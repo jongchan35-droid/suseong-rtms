@@ -1,0 +1,74 @@
+name: Daily Suseong Trades Update
+
+on:
+  schedule:
+    # 매일 오전 08:30 (KST) = UTC 전날 23:30
+    - cron: "30 23 * * *"
+  workflow_dispatch:
+    inputs:
+      backfill_months:
+        description: "초기 백필 개월 수 (비워두면 기본 daily 모드: 직전월+당월 2개월 조회)"
+        required: false
+        default: ""
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-suseong-trades
+  cancel-in-progress: false
+
+jobs:
+  collect-and-publish:
+    runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Seoul
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+          cache-dependency-path: "requirements.txt"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Collect Suseong-gu real estate trades
+        env:
+          DATA_GO_KR_API_KEY: ${{ secrets.DATA_GO_KR_API_KEY }}
+          BACKFILL_MONTHS: ${{ github.event.inputs.backfill_months }}
+        run: |
+          # API 수집 실패 시 src.main이 data/trades.json을 건드리지 않고 exit code 1로 종료하여
+          # 이후 대시보드 갱신 및 커밋/배포 단계가 실행되지 않도록 보호한다.
+          if [ -n "$BACKFILL_MONTHS" ]; then
+            python -m src.main --backfill-months "$BACKFILL_MONTHS"
+          else
+            python -m src.main
+          fi
+
+      - name: Build static PWA dashboard
+        run: |
+          python -m src.build_dashboard
+
+      - name: Commit and push updated data and docs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add data/trades.json data/latest_summary.json docs/
+          if git diff --cached --quiet; then
+            echo "No changes in data/ or docs/. Skipping commit."
+            exit 0
+          fi
+
+          RUN_DATE="$(date +'%Y-%m-%d')"
+          git commit -m "chore(data): update suseong trades and dashboard (${RUN_DATE} KST)"
+          git push

@@ -1,0 +1,25 @@
+{
+  "lawd_cd": "27260",
+  "region_name": "대구광역시 수성구",
+  "target_dongs": [
+    "범어동",
+    "만촌동",
+    "수성동1가",
+    "수성동2가",
+    "수성동3가",
+    "수성동4가",
+    "시지동",
+    "신매동"
+  ],
+  "apt_name_keywords": [],
+  "area_m2": {
+    "min": 59.0,
+    "max": 135.0
+  },
+  "price_10k": {
+    "min": 30000,
+    "max": 200000
+  },
+  "exclude_direct_deal": false,
+  "include_canceled": true
+}

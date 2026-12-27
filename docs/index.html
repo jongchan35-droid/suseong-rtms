@@ -1,0 +1,2397 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#1d4ed8" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="수성실거래" />
+  <title>수성구 실거래 · 대구 수성구 부동산 실거래가</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/icon-180.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <style>
+    :root {
+      --bg: #f4f6f9;
+      --surface: #ffffff;
+      --surface-muted: #f8fafc;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --text: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+      --primary: #1d4ed8;
+      --primary-soft: #eff6ff;
+      --primary-border: #bfdbfe;
+      --danger: #dc2626;
+      --danger-soft: #fef2f2;
+      --danger-border: #fecaca;
+      --success: #047857;
+      --success-soft: #ecfdf5;
+      --success-border: #a7f3d0;
+      --amber: #b45309;
+      --amber-soft: #fffbeb;
+      --amber-border: #fde68a;
+      --orange: #c2410c;
+      --orange-soft: #fff7ed;
+      --orange-border: #fed7aa;
+      --purple: #6d28d9;
+      --purple-soft: #f5f3ff;
+      --purple-border: #ddd6fe;
+      --radius: 14px;
+      --radius-sm: 10px;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+      --bottom-nav-height: 68px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", "Segoe UI", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      padding-top: env(safe-area-inset-top);
+      padding-left: env(safe-area-inset-left);
+      padding-right: env(safe-area-inset-right);
+    }
+
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 18px 16px 56px;
+    }
+
+    /* Header */
+    .header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .header-title-wrap h1 {
+      font-size: clamp(1.3rem, 2.5vw, 1.7rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .region-chip {
+      font-size: 0.76rem;
+      font-weight: 700;
+      background: var(--primary-soft);
+      color: var(--primary);
+      border: 1px solid var(--primary-border);
+      padding: 2px 9px;
+      border-radius: 999px;
+    }
+
+    .header-subtitle {
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+      margin-top: 3px;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .meta-updated {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 44px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 13px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      box-shadow: var(--shadow);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #10b981;
+      flex-shrink: 0;
+    }
+
+    .status-dot.stale {
+      background: #f97316;
+    }
+
+    .stale-badge {
+      display: inline-flex;
+      align-items: center;
+      background: var(--orange-soft);
+      color: var(--orange);
+      border: 1px solid var(--orange-border);
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 1px 7px;
+      border-radius: 999px;
+      margin-left: 2px;
+    }
+
+    .refresh-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 44px;
+      min-width: 44px;
+      padding: 0 14px;
+      border: 1px solid var(--border-strong);
+      border-radius: 999px;
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.84rem;
+      font-weight: 700;
+      font-family: inherit;
+      cursor: pointer;
+      box-shadow: var(--shadow);
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .refresh-btn:hover {
+      background: var(--primary-soft);
+      border-color: var(--primary-border);
+      color: var(--primary);
+    }
+
+    .refresh-btn.loading svg {
+      animation: spin 0.8s linear infinite;
+    }
+
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    .toast-bar {
+      display: none;
+      margin-bottom: 12px;
+      padding: 9px 14px;
+      border-radius: var(--radius-sm);
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 0.83rem;
+      font-weight: 600;
+    }
+
+    .toast-bar.visible {
+      display: block;
+    }
+
+    .sample-banner {
+      display: none;
+      margin-bottom: 14px;
+      padding: 10px 14px;
+      border-radius: var(--radius-sm);
+      background: var(--amber-soft);
+      border: 1px solid var(--amber-border);
+      color: var(--amber);
+      font-size: 0.84rem;
+      font-weight: 600;
+    }
+
+    .sample-banner.visible {
+      display: block;
+    }
+
+    .error-box {
+      display: none;
+      background: var(--danger-soft);
+      border: 1px solid var(--danger-border);
+      color: var(--danger);
+      padding: 16px 18px;
+      border-radius: var(--radius);
+      margin-bottom: 18px;
+      font-size: 0.9rem;
+    }
+
+    .error-box.visible {
+      display: block;
+    }
+
+    .error-box code,
+    .sample-banner code {
+      background: rgba(15, 23, 42, 0.07);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.85em;
+    }
+
+    /* Summary Cards */
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .summary-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 15px 16px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      min-width: 0;
+    }
+
+    .summary-label {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .summary-value {
+      font-size: clamp(1.28rem, 2.2vw, 1.65rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      font-variant-numeric: tabular-nums;
+      color: var(--text);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .summary-value.accent-new { color: var(--primary); }
+    .summary-value.accent-cancel { color: var(--danger); }
+    .summary-value.accent-high { color: var(--amber); font-size: clamp(1.08rem, 1.8vw, 1.38rem); }
+
+    .summary-sub {
+      font-size: 0.76rem;
+      color: var(--text-secondary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* Desktop Top Tabs */
+    .tabs-bar {
+      display: flex;
+      gap: 6px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 6px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow);
+    }
+
+    .tab-btn {
+      flex: 1 0 auto;
+      min-height: 44px;
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      font-size: 0.92rem;
+      font-weight: 700;
+      padding: 10px 16px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      white-space: nowrap;
+    }
+
+    .tab-btn:hover {
+      background: var(--surface-muted);
+      color: var(--text);
+    }
+
+    .tab-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .tab-count {
+      font-size: 0.74rem;
+      padding: 1px 7px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.08);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .tab-btn.active .tab-count {
+      background: rgba(255, 255, 255, 0.22);
+      color: #ffffff;
+    }
+
+    /* Mobile Bottom Fixed Tab Bar (hidden on desktop) */
+    .bottom-nav {
+      display: none;
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-top: 1px solid var(--border);
+      padding: 6px 8px calc(8px + env(safe-area-inset-bottom));
+      box-shadow: 0 -2px 12px rgba(15, 23, 42, 0.06);
+    }
+
+    .bottom-nav-inner {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .bottom-tab-btn {
+      min-height: 48px;
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      border-radius: 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      font-family: inherit;
+      cursor: pointer;
+      position: relative;
+    }
+
+    .bottom-tab-btn.active {
+      color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    .bottom-tab-badge {
+      position: absolute;
+      top: 4px;
+      right: calc(50% - 26px);
+      font-size: 0.66rem;
+      font-weight: 800;
+      min-width: 18px;
+      height: 16px;
+      line-height: 16px;
+      padding: 0 4px;
+      border-radius: 999px;
+      background: var(--primary);
+      color: #ffffff;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .tab-panel {
+      display: none;
+    }
+
+    .tab-panel.active {
+      display: block;
+    }
+
+    /* Card / Panel */
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .toolbar {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      background: var(--surface-muted);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .toolbar-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Segmented range toggle */
+    .segmented {
+      display: inline-flex;
+      background: #e2e8f0;
+      border-radius: 10px;
+      padding: 3px;
+      gap: 3px;
+    }
+
+    .seg-btn {
+      min-height: 38px;
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 0 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .seg-btn.active {
+      background: var(--surface);
+      color: var(--primary);
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08);
+    }
+
+    /* Toggle Switch */
+    .toggle-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      min-height: 44px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--text);
+      cursor: pointer;
+      user-select: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0 13px;
+    }
+
+    .toggle-label.fav-toggle {
+      border-color: var(--amber-border);
+      background: var(--amber-soft);
+      color: var(--amber);
+    }
+
+    .toggle-label input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      accent-color: var(--primary);
+      cursor: pointer;
+    }
+
+    /* Date Group Section (7-day feed) */
+    .feed-group {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .feed-group:last-child {
+      border-bottom: none;
+    }
+
+    .feed-group-header {
+      padding: 11px 16px;
+      background: #f1f5f9;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .feed-group-header.is-today {
+      background: var(--primary-soft);
+      border-bottom-color: var(--primary-border);
+    }
+
+    .feed-date-title {
+      font-size: 0.9rem;
+      font-weight: 800;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .feed-date-counts {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    /* Filter Form Grid */
+    .filter-grid {
+      padding: 14px;
+      border-bottom: 1px solid var(--border);
+      background: var(--surface-muted);
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      min-width: 0;
+    }
+
+    .field label {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+
+    .field select,
+    .field input {
+      width: 100%;
+      min-height: 44px;
+      padding: 0 10px;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.9rem;
+      font-family: inherit;
+    }
+
+    .field select:focus,
+    .field input:focus {
+      outline: 2px solid var(--primary-border);
+      border-color: var(--primary);
+    }
+
+    .price-inputs {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .price-inputs span {
+      color: var(--text-muted);
+      font-size: 0.8rem;
+    }
+
+    .sub-toolbar {
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+    }
+
+    .btn-reset {
+      min-height: 44px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text-secondary);
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 0 12px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+    }
+
+    .btn-reset:hover {
+      background: var(--surface-muted);
+      color: var(--text);
+    }
+
+    /* Badges */
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 6px;
+      border: 1px solid transparent;
+      white-space: nowrap;
+      line-height: 1.35;
+    }
+
+    .badge-new {
+      background: var(--primary-soft);
+      color: var(--primary);
+      border-color: var(--primary-border);
+    }
+
+    .badge-canceled {
+      background: var(--danger-soft);
+      color: var(--danger);
+      border-color: var(--danger-border);
+    }
+
+    .badge-newhigh {
+      background: var(--amber-soft);
+      color: var(--amber);
+      border-color: var(--amber-border);
+    }
+
+    .badge-watchlist {
+      background: var(--success-soft);
+      color: var(--success);
+      border-color: var(--success-border);
+    }
+
+    .badge-direct {
+      background: var(--purple-soft);
+      color: var(--purple);
+      border-color: var(--purple-border);
+    }
+
+    .badge-lag {
+      background: #f1f5f9;
+      color: #475569;
+      border-color: #e2e8f0;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Table (Desktop > 768px) */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+    }
+
+    thead th {
+      text-align: left;
+      padding: 11px 12px;
+      font-size: 0.77rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      background: var(--surface-muted);
+      border-bottom: 1px solid var(--border);
+      white-space: nowrap;
+    }
+
+    tbody td {
+      padding: 11px 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: middle;
+    }
+
+    tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    tbody tr:hover {
+      background: #f8fafc;
+    }
+
+    tbody tr.row-canceled {
+      background: #fffafa;
+    }
+
+    tbody tr.row-canceled .price-main {
+      text-decoration: line-through;
+      color: var(--text-muted);
+    }
+
+    .num {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .apt-cell {
+      min-width: 170px;
+    }
+
+    .apt-link {
+      background: none;
+      border: none;
+      padding: 0;
+      font: inherit;
+      font-weight: 800;
+      color: var(--text);
+      cursor: pointer;
+      text-align: left;
+    }
+
+    .apt-link:hover {
+      color: var(--primary);
+      text-decoration: underline;
+    }
+
+    .dong-sub {
+      font-size: 0.77rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .price-main {
+      font-weight: 800;
+      color: var(--text);
+      font-size: 0.96rem;
+    }
+
+    .price-sub {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    .diff-up {
+      color: #dc2626;
+      font-weight: 700;
+    }
+
+    .diff-down {
+      color: #2563eb;
+      font-weight: 700;
+    }
+
+    .diff-flat {
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .date-pair {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .date-pair-inline {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      flex-wrap: wrap;
+      font-size: 0.83rem;
+    }
+
+    .date-label {
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .star-btn {
+      background: none;
+      border: none;
+      cursor: pointer;
+      min-width: 44px;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+      line-height: 1;
+      color: #cbd5e1;
+      border-radius: 10px;
+      transition: transform 0.1s ease, color 0.15s ease;
+    }
+
+    .star-btn:hover {
+      color: #f59e0b;
+      background: #fffbeb;
+    }
+
+    .star-btn.active {
+      color: #f59e0b;
+    }
+
+    /* Mobile Card List (<= 768px) */
+    .card-list {
+      display: none;
+      padding: 10px 12px;
+      gap: 10px;
+      flex-direction: column;
+    }
+
+    .trade-card {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 13px;
+      background: var(--surface);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .trade-card.row-canceled {
+      background: #fffafa;
+      border-color: var(--danger-border);
+    }
+
+    .trade-card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 6px;
+    }
+
+    .trade-card-price {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .trade-card-meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 6px 10px;
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+      padding-top: 7px;
+      border-top: 1px dashed var(--border);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Empty State */
+    .empty-state {
+      padding: 40px 20px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    /* Tab 3: Trend */
+    .trend-controls {
+      padding: 14px;
+      border-bottom: 1px solid var(--border);
+      background: var(--surface-muted);
+      display: grid;
+      grid-template-columns: 1fr 1.6fr 1.2fr;
+      gap: 10px;
+    }
+
+    .trend-stats {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      padding: 14px;
+      border-bottom: 1px solid var(--border);
+      background: var(--surface);
+    }
+
+    .mini-stat {
+      background: var(--surface-muted);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+
+    .mini-stat-label {
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .mini-stat-value {
+      font-size: 1.02rem;
+      font-weight: 800;
+      margin-top: 2px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .chart-box {
+      position: relative;
+      height: 360px;
+      padding: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-heading {
+      padding: 12px 16px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+      background: var(--surface-muted);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .footer-note {
+      margin-top: 20px;
+      text-align: center;
+      font-size: 0.76rem;
+      color: var(--text-muted);
+    }
+
+    /* Tablet */
+    @media (max-width: 1024px) {
+      .summary-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .filter-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+      .trend-controls {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    /* Mobile (<= 768px) */
+    @media (max-width: 768px) {
+      .container {
+        padding: 14px 12px calc(var(--bottom-nav-height) + 28px + env(safe-area-inset-bottom));
+      }
+      .header {
+        align-items: flex-start;
+      }
+      .header-actions {
+        width: 100%;
+        justify-content: space-between;
+      }
+      .meta-updated {
+        flex: 1 1 auto;
+        justify-content: flex-start;
+      }
+      .summary-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+      }
+      .summary-card {
+        padding: 12px 13px;
+      }
+      .tabs-bar {
+        display: none;
+      }
+      .bottom-nav {
+        display: block;
+      }
+      .filter-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .trend-controls {
+        grid-template-columns: 1fr;
+      }
+      .trend-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .chart-box {
+        height: 270px;
+        padding: 10px 6px;
+      }
+      .table-wrap {
+        display: none;
+      }
+      .card-list {
+        display: flex;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="header-title-wrap">
+        <h1>
+          수성구 실거래
+          <span class="region-chip" id="region-chip">대구 수성구 · 27260</span>
+        </h1>
+        <p class="header-subtitle">
+          국토교통부 아파트 매매 실거래 상세자료 일일 추적
+        </p>
+      </div>
+      <div class="header-actions">
+        <div class="meta-updated" id="meta-updated">
+          <span class="status-dot" id="freshness-dot"></span>
+          <span id="freshness-text">업데이트 불러오는 중...</span>
+          <span class="stale-badge" id="stale-badge" style="display: none;">갱신 지연</span>
+        </div>
+        <button type="button" class="refresh-btn" id="refresh-btn" aria-label="최신 데이터 새로고침">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12a9 9 0 1 1-2.64-6.36" />
+            <polyline points="21 3 21 9 15 9" />
+          </svg>
+          <span>새로고침</span>
+        </button>
+      </div>
+    </header>
+
+    <div class="toast-bar" id="toast-bar" role="status" aria-live="polite"></div>
+
+    <div class="sample-banner" id="sample-banner">
+      미리보기용 더미 데이터로 표시 중입니다. 실제 데이터를 반영하려면 <code>python -m src.main</code> 실행 후 <code>python -m src.build_dashboard</code>를 실행하세요.
+    </div>
+
+    <div class="error-box" id="error-box"></div>
+
+    <!-- 상단 요약 카드 4개 -->
+    <section class="summary-grid" aria-label="핵심 요약 지표">
+      <article class="summary-card">
+        <div class="summary-label">신규 발견 <span id="card-run-date"></span></div>
+        <div class="summary-value accent-new" id="card-new-total">-</div>
+        <div class="summary-sub" id="card-new-clean">직거래·해제 제외 -건</div>
+      </article>
+      <article class="summary-card">
+        <div class="summary-label">계약 해제 감지</div>
+        <div class="summary-value accent-cancel" id="card-canceled">-</div>
+        <div class="summary-sub" id="card-canceled-sub">최근 실행일 기준</div>
+      </article>
+      <article class="summary-card">
+        <div class="summary-label">최근 30일 거래량</div>
+        <div class="summary-value" id="card-30d-count">-</div>
+        <div class="summary-sub" id="card-30d-sub">계약일 기준</div>
+      </article>
+      <article class="summary-card">
+        <div class="summary-label">최근 30일 최고가</div>
+        <div class="summary-value accent-high" id="card-30d-top-price">-</div>
+        <div class="summary-sub" id="card-30d-top-detail">-</div>
+      </article>
+    </section>
+
+    <!-- 데스크톱 상단 탭 -->
+    <nav class="tabs-bar" role="tablist" aria-label="대시보드 탭">
+      <button class="tab-btn active" role="tab" aria-selected="true" data-tab="changes">
+        오늘의 변동 · 7일 피드 <span class="tab-count" id="tab-count-changes">0</span>
+      </button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="all">
+        수성구 전체 실거래 조회 <span class="tab-count" id="tab-count-all">0</span>
+      </button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="trend">
+        단지별 실거래 추이
+      </button>
+    </nav>
+
+    <!-- 탭 1: 오늘의 변동 내역 & 최근 7일 피드 -->
+    <section class="tab-panel active" id="panel-changes" role="tabpanel">
+      <div class="panel">
+        <div class="toolbar">
+          <div class="toolbar-group">
+            <div class="segmented" role="group" aria-label="변동 조회 기간">
+              <button type="button" class="seg-btn active" data-feed-scope="7d">최근 7일 피드</button>
+              <button type="button" class="seg-btn" data-feed-scope="today">오늘만</button>
+            </div>
+            <label class="toggle-label">
+              <input type="checkbox" id="changes-exclude-direct" checked />
+              직거래 제외
+            </label>
+            <label class="toggle-label">
+              <input type="checkbox" id="changes-exclude-canceled" checked />
+              해제 건 제외
+            </label>
+            <label class="toggle-label fav-toggle">
+              <input type="checkbox" id="changes-favorites-only" />
+              <span>★ 관심만 보기 <span id="changes-fav-count">(0)</span></span>
+            </label>
+          </div>
+          <div id="changes-status-hint" style="font-size: 0.81rem; color: var(--text-secondary);"></div>
+        </div>
+
+        <div id="changes-feed-container"></div>
+        <div class="empty-state" id="changes-empty" style="display: none;"></div>
+      </div>
+    </section>
+
+    <!-- 탭 2: 수성구 전체 실거래 조회 -->
+    <section class="tab-panel" id="panel-all" role="tabpanel">
+      <div class="panel">
+        <div class="filter-grid">
+          <div class="field">
+            <label for="all-dong">법정동</label>
+            <select id="all-dong">
+              <option value="">전체 법정동</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="all-search">단지명 검색</label>
+            <input type="text" id="all-search" placeholder="예: 푸르지오, 자이, 힐스테이트" />
+          </div>
+          <div class="field">
+            <label for="all-area">전용면적 구간</label>
+            <select id="all-area">
+              <option value="">전체 면적</option>
+              <option value="under60">60㎡ 미만 (~59형)</option>
+              <option value="60to85">60~85㎡ (59~84형)</option>
+              <option value="85to102">85~102㎡ (중형)</option>
+              <option value="over102">102㎡ 이상 (대형)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>거래금액 (만원)</label>
+            <div class="price-inputs">
+              <input type="number" id="all-min-price" placeholder="최소" step="1000" min="0" />
+              <span>~</span>
+              <input type="number" id="all-max-price" placeholder="최대" step="1000" min="0" />
+            </div>
+          </div>
+          <div class="field">
+            <label for="all-sort">정렬 기준</label>
+            <select id="all-sort">
+              <option value="first_seen_desc">최신 발견순</option>
+              <option value="deal_date_desc">계약일 최신순</option>
+              <option value="price_desc">거래금액 높은순</option>
+              <option value="price_asc">거래금액 낮은순</option>
+              <option value="diff_desc">등락률 높은순</option>
+              <option value="diff_asc">등락률 낮은순</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="all-quick">추가 필터</label>
+            <select id="all-quick">
+              <option value="all">전체 보기</option>
+              <option value="watchlist">설정 관심조건 일치</option>
+              <option value="newhigh">신고가 거래만</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="sub-toolbar">
+          <div class="toolbar-group">
+            <label class="toggle-label fav-toggle">
+              <input type="checkbox" id="all-favorites-only" />
+              <span>★ 관심만 보기 <span id="all-fav-count">(0)</span></span>
+            </label>
+            <label class="toggle-label">
+              <input type="checkbox" id="all-exclude-direct" />
+              직거래 제외
+            </label>
+            <label class="toggle-label">
+              <input type="checkbox" id="all-exclude-canceled" />
+              해제 건 제외
+            </label>
+          </div>
+          <div class="toolbar-group">
+            <span id="all-result-count">0건</span>
+            <button type="button" class="btn-reset" id="all-reset-btn">필터 초기화</button>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th style="width: 44px;">★</th>
+                <th>배지</th>
+                <th>단지명 / 법정동</th>
+                <th class="num">전용면적 / 층</th>
+                <th class="num">거래금액</th>
+                <th class="num">중윗값 대비</th>
+                <th>계약일 ↔ 발견일</th>
+              </tr>
+            </thead>
+            <tbody id="all-tbody"></tbody>
+          </table>
+        </div>
+        <div class="card-list" id="all-cards"></div>
+        <div class="empty-state" id="all-empty" style="display: none;">
+          조건에 일치하는 실거래 내역이 없습니다.
+        </div>
+      </div>
+    </section>
+
+    <!-- 탭 3: 단지별 실거래 추이 -->
+    <section class="tab-panel" id="panel-trend" role="tabpanel">
+      <div class="panel">
+        <div class="trend-controls">
+          <div class="field">
+            <label for="trend-dong">법정동 필터</label>
+            <select id="trend-dong">
+              <option value="">전체 법정동</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="trend-complex">단지 선택</label>
+            <select id="trend-complex"></select>
+          </div>
+          <div class="field">
+            <label for="trend-area">전용면적 구간 (±2㎡ 그룹)</label>
+            <select id="trend-area"></select>
+          </div>
+        </div>
+
+        <div class="trend-stats">
+          <div class="mini-stat">
+            <div class="mini-stat-label">중개거래 중윗값 (해제 제외)</div>
+            <div class="mini-stat-value" id="trend-stat-median">-</div>
+          </div>
+          <div class="mini-stat">
+            <div class="mini-stat-label">기간 내 최고가 (중개·미해제)</div>
+            <div class="mini-stat-value" id="trend-stat-max">-</div>
+          </div>
+          <div class="mini-stat">
+            <div class="mini-stat-label">기간 내 최저가 (중개·미해제)</div>
+            <div class="mini-stat-value" id="trend-stat-min">-</div>
+          </div>
+          <div class="mini-stat">
+            <div class="mini-stat-label">표시 거래 건수</div>
+            <div class="mini-stat-value" id="trend-stat-count">-</div>
+          </div>
+        </div>
+
+        <div class="chart-box">
+          <canvas id="trend-chart"></canvas>
+        </div>
+
+        <div class="section-heading">선택 단지 거래 상세 내역</div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>계약일</th>
+                <th>발견일</th>
+                <th class="num">전용면적</th>
+                <th class="num">층</th>
+                <th class="num">거래금액</th>
+                <th class="num">중윗값 대비</th>
+                <th>구분 / 상태</th>
+              </tr>
+            </thead>
+            <tbody id="trend-tbody"></tbody>
+          </table>
+        </div>
+        <div class="card-list" id="trend-cards"></div>
+        <div class="empty-state" id="trend-empty" style="display: none;">
+          선택한 단지·면적 구간의 거래 데이터가 없습니다.
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer-note">
+      데이터 출처: 국토교통부 아파트 매매 실거래가 상세 자료 (RTMSDataSvcAptTradeDev) · 중윗값 및 신고가는 동일 단지·유사 면적(±2㎡) 중개거래(해제 제외) 기준
+    </footer>
+  </div>
+
+  <!-- 모바일 하단 고정 탭바 -->
+  <nav class="bottom-nav" aria-label="모바일 하단 메뉴">
+    <div class="bottom-nav-inner">
+      <button type="button" class="bottom-tab-btn active" data-tab="changes">
+        <span class="bottom-tab-badge" id="bottom-count-changes">0</span>
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" />
+          <path d="M13.73 21a2 2 0 0 1-3.46 0" />
+        </svg>
+        <span>변동</span>
+      </button>
+      <button type="button" class="bottom-tab-btn" data-tab="all">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8" />
+          <line x1="21" y1="21" x2="16.65" y2="16.65" />
+        </svg>
+        <span>전체</span>
+      </button>
+      <button type="button" class="bottom-tab-btn" data-tab="trend">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="22 7 13.5 15.5 8.5 10.5 2 17" />
+          <polyline points="16 7 22 7 22 13" />
+        </svg>
+        <span>추이</span>
+      </button>
+    </div>
+  </nav>
+
+  <script>
+    (function () {
+      "use strict";
+
+      const BUILD_VERSION = "20261227224828";
+      const DATA_BASE_URL = "./data/dashboard_data.json";
+      const FAVORITES_KEY = "suseong_rtms_favorites_v1";
+      const STALE_THRESHOLD_HOURS = 36;
+
+      const state = {
+        data: null,
+        trades: [],
+        tradesById: new Map(),
+        favorites: loadFavorites(),
+        activeTab: "changes",
+        feedScope: "7d", // "7d" | "today"
+        chart: null,
+        selectedComplexKey: "",
+        selectedAreaGroup: "all",
+        toastTimer: null,
+      };
+
+      /* ---------- PWA Service Worker ---------- */
+      function registerServiceWorker() {
+        if ("serviceWorker" in navigator && window.location.protocol !== "file:") {
+          navigator.serviceWorker.register("./sw.js", { scope: "./" }).catch(() => {
+            // Service worker registration failed silently
+          });
+        }
+      }
+
+      /* ---------- Utilities ---------- */
+      function loadFavorites() {
+        try {
+          const raw = localStorage.getItem(FAVORITES_KEY);
+          if (!raw) return new Set();
+          const parsed = JSON.parse(raw);
+          return new Set(Array.isArray(parsed) ? parsed : []);
+        } catch (err) {
+          return new Set();
+        }
+      }
+
+      function saveFavorites() {
+        try {
+          localStorage.setItem(FAVORITES_KEY, JSON.stringify(Array.from(state.favorites)));
+        } catch (err) {
+          // localStorage unavailable
+        }
+      }
+
+      function showToast(message) {
+        const bar = document.getElementById("toast-bar");
+        bar.textContent = message;
+        bar.classList.add("visible");
+        if (state.toastTimer) clearTimeout(state.toastTimer);
+        state.toastTimer = setTimeout(() => {
+          bar.classList.remove("visible");
+        }, 2600);
+      }
+
+      function complexKeyOf(t) {
+        return `${t.umd_nm}::${t.apt_nm}`;
+      }
+
+      function escapeHtml(value) {
+        return String(value == null ? "" : value)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;");
+      }
+
+      function formatPriceKorean(manwon) {
+        if (manwon == null || Number.isNaN(Number(manwon))) return "-";
+        const n = Math.round(Number(manwon));
+        const eok = Math.floor(n / 10000);
+        const rest = n % 10000;
+        if (eok > 0 && rest > 0) return `${eok}억 ${rest.toLocaleString("ko-KR")}만`;
+        if (eok > 0) return `${eok}억`;
+        return `${rest.toLocaleString("ko-KR")}만`;
+      }
+
+      function formatManwon(manwon) {
+        if (manwon == null || Number.isNaN(Number(manwon))) return "-";
+        return `${Math.round(Number(manwon)).toLocaleString("ko-KR")}만`;
+      }
+
+      function formatArea(area) {
+        return `${Number(area).toFixed(2)}㎡`;
+      }
+
+      function getKstDateString(dateObj) {
+        const kstMs = dateObj.getTime() + 9 * 3600000;
+        return new Date(kstMs).toISOString().slice(0, 10);
+      }
+
+      function formatFreshness(isoStr) {
+        if (!isoStr) return { text: "업데이트 정보 없음", isStale: true };
+        const parsedMs = Date.parse(isoStr);
+        const match = String(isoStr).match(/^(\d{4}-\d{2}-\d{2})T(\d{2}:\d{2})/);
+        const datePart = match ? match[1] : String(isoStr).slice(0, 10);
+        const timePart = match ? match[2] : "";
+
+        const now = new Date();
+        const todayKst = getKstDateString(now);
+        const yesterdayKst = getKstDateString(new Date(now.getTime() - 86400000));
+
+        let labelDate = datePart;
+        if (datePart === todayKst) {
+          labelDate = "오늘";
+        } else if (datePart === yesterdayKst) {
+          labelDate = "어제";
+        }
+
+        const text = timePart ? `${labelDate} ${timePart} 업데이트` : `${labelDate} 업데이트`;
+        const elapsedHours = Number.isNaN(parsedMs) ? 0 : (Date.now() - parsedMs) / 3600000;
+        const isStale = elapsedHours >= STALE_THRESHOLD_HOURS;
+        return { text, isStale, elapsedHours };
+      }
+
+      function calcLagDays(dealDate, seenDate) {
+        if (!dealDate || !seenDate) return null;
+        const d1 = Date.parse(`${dealDate}T00:00:00Z`);
+        const d2 = Date.parse(`${seenDate}T00:00:00Z`);
+        if (Number.isNaN(d1) || Number.isNaN(d2)) return null;
+        return Math.round((d2 - d1) / 86400000);
+      }
+
+      function renderDiffPct(analytics) {
+        if (!analytics || analytics.diff_from_median_pct == null) {
+          return `<span class="diff-flat">-</span>`;
+        }
+        const pct = Number(analytics.diff_from_median_pct);
+        const sign = pct > 0 ? "+" : "";
+        const cls = pct > 0 ? "diff-up" : pct < 0 ? "diff-down" : "diff-flat";
+        const medianHint = analytics.median_price != null
+          ? `<div class="price-sub">중위 ${formatPriceKorean(analytics.median_price)} (${analytics.comparable_count}건)</div>`
+          : "";
+        return `<div class="${cls}">${sign}${pct.toFixed(2)}%</div>${medianHint}`;
+      }
+
+      function renderBadges(t, eventTypeOverride) {
+        const badges = [];
+        const effType = eventTypeOverride || t.status;
+        if (effType === "new") {
+          badges.push(`<span class="badge badge-new">신규</span>`);
+        } else if (effType === "canceled") {
+          badges.push(`<span class="badge badge-canceled">해제감지</span>`);
+        }
+        if (t.is_canceled && effType !== "canceled") {
+          badges.push(`<span class="badge badge-canceled">해제</span>`);
+        }
+        if (t.analytics && t.analytics.is_new_high) {
+          badges.push(`<span class="badge badge-newhigh">신고가</span>`);
+        }
+        if (t.matched_watchlist) {
+          badges.push(`<span class="badge badge-watchlist">관심</span>`);
+        }
+        if (t.is_direct_deal) {
+          badges.push(`<span class="badge badge-direct">직거래</span>`);
+        }
+        return `<div class="badge-row">${badges.join("") || '<span class="price-sub">중개</span>'}</div>`;
+      }
+
+      function renderDatePair(t, eventTypeOverride) {
+        const isCancelEvent = (eventTypeOverride || t.status) === "canceled";
+        const detectedLabel = isCancelEvent ? "해제감지" : "발견";
+        const detectedDate = isCancelEvent
+          ? (t.canceled_detected_at || t.last_seen_at)
+          : t.first_seen_at;
+        const lag = calcLagDays(t.deal_date, t.first_seen_at);
+        const lagBadge = lag != null && lag >= 0
+          ? `<span class="badge badge-lag">시차 +${lag}일</span>`
+          : "";
+        const cancelDayHtml = t.cancel_deal_day
+          ? `<div class="price-sub">해제사유일 ${escapeHtml(t.cancel_deal_day)}</div>`
+          : "";
+
+        return `
+          <div class="date-pair">
+            <div class="date-pair-inline">
+              <span class="date-label">계약</span> <strong>${escapeHtml(t.deal_date)}</strong>
+              <span class="date-label">→ ${detectedLabel}</span> <span>${escapeHtml(detectedDate)}</span>
+              ${lagBadge}
+            </div>
+            ${cancelDayHtml}
+          </div>
+        `;
+      }
+
+      function matchesAreaBucket(area, bucket) {
+        const a = Number(area);
+        if (!bucket) return true;
+        if (bucket === "under60") return a < 60;
+        if (bucket === "60to85") return a >= 60 && a < 85;
+        if (bucket === "85to102") return a >= 85 && a < 102;
+        if (bucket === "over102") return a >= 102;
+        return true;
+      }
+
+      function updateFavoriteCounters() {
+        const countStr = `(${state.favorites.size})`;
+        document.getElementById("changes-fav-count").textContent = countStr;
+        document.getElementById("all-fav-count").textContent = countStr;
+      }
+
+      /* ---------- Render Summary ---------- */
+      function renderSummary() {
+        const s = state.data.summary;
+        document.getElementById("region-chip").textContent = `${s.region_name} · ${s.lawd_cd}`;
+
+        const freshness = formatFreshness(s.last_updated_at);
+        document.getElementById("freshness-text").textContent = freshness.text;
+        const dot = document.getElementById("freshness-dot");
+        const staleBadge = document.getElementById("stale-badge");
+        dot.classList.toggle("stale", freshness.isStale);
+        staleBadge.style.display = freshness.isStale ? "inline-flex" : "none";
+        if (freshness.isStale && freshness.elapsedHours) {
+          staleBadge.title = `마지막 갱신 후 약 ${Math.floor(freshness.elapsedHours)}시간 경과`;
+        }
+
+        const banner = document.getElementById("sample-banner");
+        banner.classList.toggle("visible", Boolean(s.is_sample));
+
+        document.getElementById("card-run-date").textContent = s.last_run_date || "";
+        document.getElementById("card-new-total").textContent = `${s.new_count.toLocaleString("ko-KR")}건`;
+        document.getElementById("card-new-clean").textContent =
+          `직거래·해제 제외 ${s.new_clean_count.toLocaleString("ko-KR")}건`;
+
+        document.getElementById("card-canceled").textContent = `${s.canceled_count.toLocaleString("ko-KR")}건`;
+        document.getElementById("card-canceled-sub").textContent =
+          `누적 해제 총 ${(s.total_canceled_count || 0).toLocaleString("ko-KR")}건`;
+
+        document.getElementById("card-30d-count").textContent = `${s.recent_30d_count.toLocaleString("ko-KR")}건`;
+        document.getElementById("card-30d-sub").textContent =
+          `직거래·해제 제외 ${s.recent_30d_clean_count.toLocaleString("ko-KR")}건`;
+
+        const top = s.recent_30d_top_trade;
+        if (top) {
+          document.getElementById("card-30d-top-price").textContent = formatPriceKorean(top.deal_amount);
+          document.getElementById("card-30d-top-detail").textContent =
+            `${top.apt_nm} (${top.umd_nm}) · ${formatArea(top.exclu_use_ar)}`;
+        } else {
+          document.getElementById("card-30d-top-price").textContent = "-";
+          document.getElementById("card-30d-top-detail").textContent = "최근 30일 거래 없음";
+        }
+      }
+
+      /* ---------- Row & Card Renderers ---------- */
+      function renderTradeTableRow(t, eventTypeOverride) {
+        const key = complexKeyOf(t);
+        const isFav = state.favorites.has(key);
+        const rowCls = t.is_canceled ? "row-canceled" : "";
+        return `
+          <tr class="${rowCls}">
+            <td>
+              <button type="button" class="star-btn ${isFav ? "active" : ""}" data-fav-key="${escapeHtml(key)}" title="관심 단지 즐겨찾기">
+                ${isFav ? "★" : "☆"}
+              </button>
+            </td>
+            <td>${renderBadges(t, eventTypeOverride)}</td>
+            <td class="apt-cell">
+              <button type="button" class="apt-link" data-jump-complex="${escapeHtml(key)}" data-jump-area="${t.exclu_use_ar}">
+                ${escapeHtml(t.apt_nm)}
+              </button>
+              <div class="dong-sub">${escapeHtml(t.umd_nm)}${t.build_year ? ` · ${t.build_year}년` : ""}</div>
+            </td>
+            <td class="num">
+              <div>${formatArea(t.exclu_use_ar)}</div>
+              <div class="price-sub">${t.floor}층</div>
+            </td>
+            <td class="num">
+              <div class="price-main">${formatPriceKorean(t.deal_amount)}</div>
+              <div class="price-sub">${formatManwon(t.deal_amount)}</div>
+            </td>
+            <td class="num">${renderDiffPct(t.analytics)}</td>
+            <td>${renderDatePair(t, eventTypeOverride)}</td>
+          </tr>
+        `;
+      }
+
+      function renderTradeMobileCard(t, eventTypeOverride) {
+        const key = complexKeyOf(t);
+        const isFav = state.favorites.has(key);
+        const rowCls = t.is_canceled ? "row-canceled" : "";
+        const isCancelEvent = (eventTypeOverride || t.status) === "canceled";
+        const lag = calcLagDays(t.deal_date, t.first_seen_at);
+        const lagText = lag != null && lag >= 0 ? ` (+${lag}일)` : "";
+        const detectedLabel = isCancelEvent ? "해제감지" : "발견";
+        const detectedDate = isCancelEvent
+          ? (t.canceled_detected_at || t.last_seen_at)
+          : t.first_seen_at;
+
+        return `
+          <article class="trade-card ${rowCls}">
+            <div class="trade-card-top">
+              <div style="min-width: 0; flex: 1;">
+                ${renderBadges(t, eventTypeOverride)}
+                <div style="margin-top: 6px;">
+                  <button type="button" class="apt-link" data-jump-complex="${escapeHtml(key)}" data-jump-area="${t.exclu_use_ar}">
+                    ${escapeHtml(t.apt_nm)}
+                  </button>
+                  <div class="dong-sub">${escapeHtml(t.umd_nm)} · ${formatArea(t.exclu_use_ar)} · ${t.floor}층</div>
+                </div>
+              </div>
+              <button type="button" class="star-btn ${isFav ? "active" : ""}" data-fav-key="${escapeHtml(key)}" title="관심 단지 즐겨찾기">
+                ${isFav ? "★" : "☆"}
+              </button>
+            </div>
+            <div class="trade-card-price">
+              <div>
+                <span class="price-main">${formatPriceKorean(t.deal_amount)}</span>
+                <span class="price-sub" style="margin-left: 5px;">${formatManwon(t.deal_amount)}</span>
+              </div>
+              <div style="text-align: right;">${renderDiffPct(t.analytics)}</div>
+            </div>
+            <div class="trade-card-meta">
+              <span>계약 <strong>${escapeHtml(t.deal_date)}</strong></span>
+              <span>${detectedLabel} <strong>${escapeHtml(detectedDate)}</strong>${lagText}</span>
+            </div>
+          </article>
+        `;
+      }
+
+      /* ---------- Tab 1: Today's Changes & 7-Day Feed ---------- */
+      function buildFallbackFeed() {
+        const lastDate = state.data.summary.last_run_date;
+        const changed = state.trades.filter((t) => t.status === "new" || t.status === "canceled");
+        return [
+          {
+            date: lastDate,
+            is_today: true,
+            new_count: changed.filter((t) => t.status === "new").length,
+            canceled_count: changed.filter((t) => t.status === "canceled").length,
+            items: changed.map((t) => ({ trade_id: t.trade_id, event_type: t.status })),
+          },
+        ];
+      }
+
+      function renderChangesTab() {
+        const excludeDirect = document.getElementById("changes-exclude-direct").checked;
+        const excludeCanceled = document.getElementById("changes-exclude-canceled").checked;
+        const favoritesOnly = document.getElementById("changes-favorites-only").checked;
+
+        const rawFeed = Array.isArray(state.data.recent_7d_feed) && state.data.recent_7d_feed.length > 0
+          ? state.data.recent_7d_feed
+          : buildFallbackFeed();
+
+        const scopedFeed = state.feedScope === "today" ? rawFeed.filter((g) => g.is_today) : rawFeed;
+
+        let totalVisible = 0;
+        let totalRaw = 0;
+        let hiddenDirect = 0;
+        let hiddenCanceled = 0;
+
+        const groupHtmlList = [];
+
+        for (const group of scopedFeed) {
+          const resolved = (group.items || [])
+            .map((it) => ({
+              eventType: it.event_type,
+              trade: state.tradesById.get(it.trade_id),
+            }))
+            .filter((x) => Boolean(x.trade));
+
+          totalRaw += resolved.length;
+          if (excludeDirect) hiddenDirect += resolved.filter((x) => x.trade.is_direct_deal).length;
+          if (excludeCanceled) {
+            hiddenCanceled += resolved.filter(
+              (x) => x.trade.is_canceled || x.eventType === "canceled"
+            ).length;
+          }
+
+          const filtered = resolved
+            .filter((x) => {
+              const t = x.trade;
+              if (excludeDirect && t.is_direct_deal) return false;
+              if (excludeCanceled && (t.is_canceled || x.eventType === "canceled")) return false;
+              if (favoritesOnly && !state.favorites.has(complexKeyOf(t))) return false;
+              return true;
+            })
+            .sort((a, b) => {
+              const rank = (ev) => (ev === "new" ? 0 : 1);
+              const rd = rank(a.eventType) - rank(b.eventType);
+              if (rd !== 0) return rd;
+              if (b.trade.deal_date !== a.trade.deal_date) {
+                return b.trade.deal_date.localeCompare(a.trade.deal_date);
+              }
+              return b.trade.deal_amount - a.trade.deal_amount;
+            });
+
+          if (filtered.length === 0) continue;
+          totalVisible += filtered.length;
+
+          const visNew = filtered.filter((x) => x.eventType === "new").length;
+          const visCancel = filtered.filter((x) => x.eventType === "canceled").length;
+          const todayTag = group.is_today ? `<span class="badge badge-new">오늘</span>` : "";
+
+          groupHtmlList.push(`
+            <div class="feed-group">
+              <div class="feed-group-header ${group.is_today ? "is-today" : ""}">
+                <div class="feed-date-title">
+                  <span>${escapeHtml(group.date)}</span>
+                  ${todayTag}
+                </div>
+                <div class="feed-date-counts">
+                  <span class="badge badge-new">신규 ${visNew}건</span>
+                  ${visCancel > 0 ? `<span class="badge badge-canceled">해제 ${visCancel}건</span>` : ""}
+                </div>
+              </div>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th style="width: 44px;">★</th>
+                      <th>상태 / 배지</th>
+                      <th>단지명 / 법정동</th>
+                      <th class="num">전용면적 / 층</th>
+                      <th class="num">거래금액</th>
+                      <th class="num">중윗값 대비</th>
+                      <th>계약일 ↔ 발견(감지)일</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    ${filtered.map((x) => renderTradeTableRow(x.trade, x.eventType)).join("")}
+                  </tbody>
+                </table>
+              </div>
+              <div class="card-list">
+                ${filtered.map((x) => renderTradeMobileCard(x.trade, x.eventType)).join("")}
+              </div>
+            </div>
+          `);
+        }
+
+        document.getElementById("tab-count-changes").textContent = String(totalVisible);
+        document.getElementById("bottom-count-changes").textContent = String(totalVisible);
+
+        const hints = [`표시 ${totalVisible}건 / 기간 내 ${totalRaw}건`];
+        if (hiddenDirect > 0) hints.push(`직거래 ${hiddenDirect}건 숨김`);
+        if (hiddenCanceled > 0) hints.push(`해제 ${hiddenCanceled}건 숨김`);
+        document.getElementById("changes-status-hint").textContent = hints.join(" · ");
+
+        const container = document.getElementById("changes-feed-container");
+        const empty = document.getElementById("changes-empty");
+
+        if (groupHtmlList.length === 0) {
+          container.innerHTML = "";
+          empty.style.display = "block";
+          if (favoritesOnly && state.favorites.size === 0) {
+            empty.textContent = "즐겨찾기한 관심 단지가 아직 없습니다. 거래 목록의 ☆ 별표를 눌러 관심 단지를 추가해 보세요.";
+          } else if (totalRaw > 0) {
+            empty.textContent = "상단 필터(직거래 제외 / 해제 건 제외 / 관심만 보기)로 인해 변동 내역이 숨겨져 있습니다.";
+          } else {
+            empty.textContent = "선택한 기간에 신규 발견 또는 계약 해제 감지 내역이 없습니다.";
+          }
+          return;
+        }
+
+        empty.style.display = "none";
+        container.innerHTML = groupHtmlList.join("");
+      }
+
+      /* ---------- Tab 2: All Suseong Trades ---------- */
+      function renderAllTab() {
+        const dong = document.getElementById("all-dong").value;
+        const search = document.getElementById("all-search").value.trim().toLowerCase();
+        const areaBucket = document.getElementById("all-area").value;
+        const minPriceRaw = document.getElementById("all-min-price").value;
+        const maxPriceRaw = document.getElementById("all-max-price").value;
+        const minPrice = minPriceRaw !== "" ? Number(minPriceRaw) : null;
+        const maxPrice = maxPriceRaw !== "" ? Number(maxPriceRaw) : null;
+        const sortBy = document.getElementById("all-sort").value;
+        const quick = document.getElementById("all-quick").value;
+        const favoritesOnly = document.getElementById("all-favorites-only").checked;
+        const excludeDirect = document.getElementById("all-exclude-direct").checked;
+        const excludeCanceled = document.getElementById("all-exclude-canceled").checked;
+
+        const filtered = state.trades.filter((t) => {
+          if (dong && t.umd_nm !== dong) return false;
+          if (search && !t.apt_nm.toLowerCase().includes(search) && !t.umd_nm.toLowerCase().includes(search)) {
+            return false;
+          }
+          if (!matchesAreaBucket(t.exclu_use_ar, areaBucket)) return false;
+          if (minPrice != null && t.deal_amount < minPrice) return false;
+          if (maxPrice != null && t.deal_amount > maxPrice) return false;
+          if (favoritesOnly && !state.favorites.has(complexKeyOf(t))) return false;
+          if (excludeDirect && t.is_direct_deal) return false;
+          if (excludeCanceled && t.is_canceled) return false;
+          if (quick === "watchlist" && !t.matched_watchlist) return false;
+          if (quick === "newhigh" && !(t.analytics && t.analytics.is_new_high)) return false;
+          return true;
+        });
+
+        filtered.sort((a, b) => {
+          switch (sortBy) {
+            case "first_seen_desc":
+              return (b.first_seen_at || "").localeCompare(a.first_seen_at || "")
+                || b.deal_date.localeCompare(a.deal_date);
+            case "deal_date_desc":
+              return b.deal_date.localeCompare(a.deal_date)
+                || (b.first_seen_at || "").localeCompare(a.first_seen_at || "");
+            case "price_desc":
+              return b.deal_amount - a.deal_amount;
+            case "price_asc":
+              return a.deal_amount - b.deal_amount;
+            case "diff_desc": {
+              const da = a.analytics && a.analytics.diff_from_median_pct != null ? a.analytics.diff_from_median_pct : -9999;
+              const db = b.analytics && b.analytics.diff_from_median_pct != null ? b.analytics.diff_from_median_pct : -9999;
+              return db - da;
+            }
+            case "diff_asc": {
+              const da = a.analytics && a.analytics.diff_from_median_pct != null ? a.analytics.diff_from_median_pct : 9999;
+              const db = b.analytics && b.analytics.diff_from_median_pct != null ? b.analytics.diff_from_median_pct : 9999;
+              return da - db;
+            }
+            default:
+              return 0;
+          }
+        });
+
+        document.getElementById("tab-count-all").textContent = String(state.trades.length);
+        document.getElementById("all-result-count").textContent =
+          `검색 ${filtered.length.toLocaleString("ko-KR")}건`;
+
+        const tbody = document.getElementById("all-tbody");
+        const cards = document.getElementById("all-cards");
+        const empty = document.getElementById("all-empty");
+
+        if (filtered.length === 0) {
+          tbody.innerHTML = "";
+          cards.innerHTML = "";
+          empty.style.display = "block";
+          empty.textContent = favoritesOnly && state.favorites.size === 0
+            ? "즐겨찾기한 관심 단지가 아직 없습니다. ☆ 별표를 눌러 관심 단지를 등록해 보세요."
+            : "조건에 일치하는 실거래 내역이 없습니다.";
+          return;
+        }
+
+        empty.style.display = "none";
+        tbody.innerHTML = filtered.map((t) => renderTradeTableRow(t, null)).join("");
+        cards.innerHTML = filtered.map((t) => renderTradeMobileCard(t, null)).join("");
+      }
+
+      /* ---------- Tab 3: Complex Trend ---------- */
+      function buildAreaGroups(complexTrades) {
+        const sortedAreas = Array.from(new Set(complexTrades.map((t) => Number(t.exclu_use_ar)))).sort((a, b) => a - b);
+        const groups = [];
+        for (const area of sortedAreas) {
+          const existing = groups.find((g) => Math.abs(area - g.anchor) <= 2.0);
+          if (existing) {
+            existing.min = Math.min(existing.min, area);
+            existing.max = Math.max(existing.max, area);
+          } else {
+            groups.push({ anchor: area, min: area, max: area });
+          }
+        }
+        return groups.map((g, idx) => {
+          const rep = Math.round(g.anchor);
+          const label = g.min === g.max
+            ? `${rep}㎡대 (${g.min.toFixed(2)}㎡)`
+            : `${rep}㎡대 (${g.min.toFixed(1)}~${g.max.toFixed(1)}㎡)`;
+          return { id: `g_${idx}`, min: g.min - 0.001, max: g.max + 0.001, label };
+        });
+      }
+
+      function populateTrendComplexOptions(preferredKey) {
+        const dongFilter = document.getElementById("trend-dong").value;
+        const complexMap = new Map();
+
+        for (const t of state.trades) {
+          if (dongFilter && t.umd_nm !== dongFilter) continue;
+          const key = complexKeyOf(t);
+          const entry = complexMap.get(key) || { key, umd_nm: t.umd_nm, apt_nm: t.apt_nm, count: 0 };
+          entry.count += 1;
+          complexMap.set(key, entry);
+        }
+
+        const list = Array.from(complexMap.values()).sort((a, b) => {
+          const fa = state.favorites.has(a.key) ? 0 : 1;
+          const fb = state.favorites.has(b.key) ? 0 : 1;
+          if (fa !== fb) return fa - fb;
+          if (b.count !== a.count) return b.count - a.count;
+          return a.apt_nm.localeCompare(b.apt_nm, "ko");
+        });
+
+        const select = document.getElementById("trend-complex");
+        select.innerHTML = list.map((c) => {
+          const star = state.favorites.has(c.key) ? "★ " : "";
+          return `<option value="${escapeHtml(c.key)}">${star}${escapeHtml(c.apt_nm)} (${escapeHtml(c.umd_nm)} · ${c.count}건)</option>`;
+        }).join("");
+
+        if (list.length === 0) {
+          state.selectedComplexKey = "";
+          populateTrendAreaOptions();
+          return;
+        }
+
+        if (preferredKey && complexMap.has(preferredKey)) {
+          state.selectedComplexKey = preferredKey;
+        } else if (!complexMap.has(state.selectedComplexKey)) {
+          state.selectedComplexKey = list[0].key;
+        }
+        select.value = state.selectedComplexKey;
+        populateTrendAreaOptions();
+      }
+
+      function populateTrendAreaOptions(targetArea) {
+        const select = document.getElementById("trend-area");
+        const complexTrades = state.trades.filter((t) => complexKeyOf(t) === state.selectedComplexKey);
+        const groups = buildAreaGroups(complexTrades);
+
+        const options = [`<option value="all">전체 면적 (${complexTrades.length}건)</option>`];
+        for (const g of groups) {
+          const cnt = complexTrades.filter((t) => t.exclu_use_ar >= g.min && t.exclu_use_ar <= g.max).length;
+          options.push(`<option value="${g.id}" data-min="${g.min}" data-max="${g.max}">${escapeHtml(g.label)} · ${cnt}건</option>`);
+        }
+        select.innerHTML = options.join("");
+
+        if (targetArea != null) {
+          const matched = groups.find((g) => targetArea >= g.min && targetArea <= g.max);
+          state.selectedAreaGroup = matched ? matched.id : "all";
+        } else if (groups.length > 0 && state.selectedAreaGroup === "all") {
+          let best = groups[0];
+          let bestCnt = -1;
+          for (const g of groups) {
+            const cnt = complexTrades.filter((t) => t.exclu_use_ar >= g.min && t.exclu_use_ar <= g.max).length;
+            if (cnt > bestCnt) {
+              bestCnt = cnt;
+              best = g;
+            }
+          }
+          state.selectedAreaGroup = best.id;
+        } else if (!groups.some((g) => g.id === state.selectedAreaGroup)) {
+          state.selectedAreaGroup = groups.length > 0 ? groups[0].id : "all";
+        }
+
+        select.value = state.selectedAreaGroup;
+        renderTrendView();
+      }
+
+      function computeMedian(values) {
+        if (!values.length) return null;
+        const s = [...values].sort((a, b) => a - b);
+        const mid = Math.floor(s.length / 2);
+        return s.length % 2 === 0 ? (s[mid - 1] + s[mid]) / 2 : s[mid];
+      }
+
+      function renderTrendView() {
+        const areaSelect = document.getElementById("trend-area");
+        const selectedOpt = areaSelect.options[areaSelect.selectedIndex];
+        const minA = selectedOpt && selectedOpt.dataset.min ? Number(selectedOpt.dataset.min) : null;
+        const maxA = selectedOpt && selectedOpt.dataset.max ? Number(selectedOpt.dataset.max) : null;
+
+        const trades = state.trades
+          .filter((t) => {
+            if (complexKeyOf(t) !== state.selectedComplexKey) return false;
+            if (minA != null && (t.exclu_use_ar < minA || t.exclu_use_ar > maxA)) return false;
+            return true;
+          })
+          .sort((a, b) => a.deal_date.localeCompare(b.deal_date));
+
+        const brokerValid = trades.filter((t) => t.dealing_type === "중개거래" && !t.is_direct_deal && !t.is_canceled);
+        const directValid = trades.filter((t) => t.is_direct_deal && !t.is_canceled);
+        const canceledList = trades.filter((t) => t.is_canceled);
+
+        const validPrices = brokerValid.map((t) => t.deal_amount);
+        const medianVal = computeMedian(validPrices);
+        const maxVal = validPrices.length ? Math.max(...validPrices) : null;
+        const minVal = validPrices.length ? Math.min(...validPrices) : null;
+
+        document.getElementById("trend-stat-median").textContent =
+          medianVal != null ? formatPriceKorean(medianVal) : "-";
+        document.getElementById("trend-stat-max").textContent =
+          maxVal != null ? formatPriceKorean(maxVal) : "-";
+        document.getElementById("trend-stat-min").textContent =
+          minVal != null ? formatPriceKorean(minVal) : "-";
+        document.getElementById("trend-stat-count").textContent =
+          `${trades.length}건 (중개 ${brokerValid.length} · 직거래 ${directValid.length} · 해제 ${canceledList.length})`;
+
+        renderTrendChart(trades, brokerValid, directValid, canceledList, medianVal);
+        renderTrendTable(trades);
+      }
+
+      function renderTrendChart(allTrades, brokerValid, directValid, canceledList, medianVal) {
+        const ctx = document.getElementById("trend-chart").getContext("2d");
+        if (state.chart) {
+          state.chart.destroy();
+          state.chart = null;
+        }
+        if (typeof Chart === "undefined") return;
+
+        const toPoint = (t) => ({
+          x: Date.parse(`${t.deal_date}T00:00:00Z`),
+          y: t.deal_amount,
+          raw: t,
+        });
+
+        const datasets = [
+          {
+            label: "중개거래 (정상)",
+            data: brokerValid.map(toPoint),
+            borderColor: "#1d4ed8",
+            backgroundColor: "#2563eb",
+            borderWidth: 2.2,
+            pointRadius: 5,
+            pointHoverRadius: 7,
+            showLine: true,
+            tension: 0.15,
+            order: 2,
+          },
+        ];
+
+        if (directValid.length > 0) {
+          datasets.push({
+            label: "직거래",
+            data: directValid.map(toPoint),
+            borderColor: "#6d28d9",
+            backgroundColor: "#8b5cf6",
+            pointStyle: "triangle",
+            pointRadius: 6,
+            pointHoverRadius: 8,
+            showLine: false,
+            order: 1,
+          });
+        }
+
+        if (canceledList.length > 0) {
+          datasets.push({
+            label: "계약 해제",
+            data: canceledList.map(toPoint),
+            borderColor: "#dc2626",
+            backgroundColor: "#ef4444",
+            pointStyle: "crossRot",
+            borderWidth: 2.2,
+            pointRadius: 6,
+            pointHoverRadius: 8,
+            showLine: false,
+            order: 1,
+          });
+        }
+
+        if (medianVal != null && allTrades.length > 0) {
+          const xs = allTrades.map((t) => Date.parse(`${t.deal_date}T00:00:00Z`));
+          let minX = Math.min(...xs);
+          let maxX = Math.max(...xs);
+          if (minX === maxX) {
+            minX -= 86400000 * 3;
+            maxX += 86400000 * 3;
+          }
+          datasets.push({
+            label: `중윗값 기준선 (${formatPriceKorean(medianVal)})`,
+            data: [
+              { x: minX, y: medianVal },
+              { x: maxX, y: medianVal },
+            ],
+            borderColor: "#047857",
+            backgroundColor: "#047857",
+            borderWidth: 1.8,
+            borderDash: [6, 5],
+            pointRadius: 0,
+            pointHoverRadius: 0,
+            showLine: true,
+            order: 3,
+          });
+        }
+
+        state.chart = new Chart(ctx, {
+          type: "scatter",
+          data: { datasets },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            interaction: { mode: "nearest", intersect: true },
+            plugins: {
+              legend: {
+                position: "top",
+                labels: { usePointStyle: true, boxWidth: 10, font: { size: 12 } },
+              },
+              tooltip: {
+                callbacks: {
+                  title: (items) => {
+                    const item = items[0];
+                    if (!item || !item.raw || !item.raw.raw) return item ? item.dataset.label : "";
+                    const t = item.raw.raw;
+                    return `${t.deal_date} · ${t.apt_nm}`;
+                  },
+                  label: (item) => {
+                    if (!item.raw || !item.raw.raw) return `${item.dataset.label}`;
+                    const t = item.raw.raw;
+                    const lines = [
+                      `금액: ${formatPriceKorean(t.deal_amount)} (${formatManwon(t.deal_amount)})`,
+                      `면적/층: ${formatArea(t.exclu_use_ar)} / ${t.floor}층`,
+                      `구분: ${t.dealing_type}${t.is_canceled ? " (계약해제)" : ""}`,
+                    ];
+                    if (t.cancel_deal_day) lines.push(`해제사유일: ${t.cancel_deal_day}`);
+                    return lines;
+                  },
+                },
+              },
+            },
+            scales: {
+              x: {
+                type: "linear",
+                grid: { color: "#f1f5f9" },
+                ticks: {
+                  maxTicksLimit: 6,
+                  callback: (val) => {
+                    const d = new Date(Number(val));
+                    if (Number.isNaN(d.getTime())) return "";
+                    const yy = String(d.getUTCFullYear()).slice(2);
+                    const mm = String(d.getUTCMonth() + 1).padStart(2, "0");
+                    const dd = String(d.getUTCDate()).padStart(2, "0");
+                    return `${yy}.${mm}.${dd}`;
+                  },
+                },
+              },
+              y: {
+                grid: { color: "#f1f5f9" },
+                ticks: {
+                  callback: (val) => formatPriceKorean(val),
+                },
+              },
+            },
+          },
+        });
+      }
+
+      function renderTrendTable(trades) {
+        const desc = [...trades].reverse();
+        const tbody = document.getElementById("trend-tbody");
+        const cards = document.getElementById("trend-cards");
+        const empty = document.getElementById("trend-empty");
+
+        if (desc.length === 0) {
+          tbody.innerHTML = "";
+          cards.innerHTML = "";
+          empty.style.display = "block";
+          return;
+        }
+
+        empty.style.display = "none";
+        tbody.innerHTML = desc.map((t) => {
+          const rowCls = t.is_canceled ? "row-canceled" : "";
+          return `
+            <tr class="${rowCls}">
+              <td style="font-variant-numeric: tabular-nums;"><strong>${escapeHtml(t.deal_date)}</strong></td>
+              <td style="font-variant-numeric: tabular-nums;">${escapeHtml(t.first_seen_at)}</td>
+              <td class="num">${formatArea(t.exclu_use_ar)}</td>
+              <td class="num">${t.floor}층</td>
+              <td class="num">
+                <div class="price-main">${formatPriceKorean(t.deal_amount)}</div>
+                <div class="price-sub">${formatManwon(t.deal_amount)}</div>
+              </td>
+              <td class="num">${renderDiffPct(t.analytics)}</td>
+              <td>${renderBadges(t, null)}</td>
+            </tr>
+          `;
+        }).join("");
+
+        cards.innerHTML = desc.map((t) => {
+          const rowCls = t.is_canceled ? "row-canceled" : "";
+          return `
+            <article class="trade-card ${rowCls}">
+              <div class="trade-card-top">
+                ${renderBadges(t, null)}
+                <span class="price-sub">${formatArea(t.exclu_use_ar)} · ${t.floor}층</span>
+              </div>
+              <div class="trade-card-price">
+                <span class="price-main">${formatPriceKorean(t.deal_amount)}</span>
+                <div>${renderDiffPct(t.analytics)}</div>
+              </div>
+              <div class="trade-card-meta">
+                <span>계약 ${escapeHtml(t.deal_date)}</span>
+                <span>발견 ${escapeHtml(t.first_seen_at)}</span>
+              </div>
+            </article>
+          `;
+        }).join("");
+      }
+
+      function populateDongSelects() {
+        const prevAll = document.getElementById("all-dong").value;
+        const prevTrend = document.getElementById("trend-dong").value;
+
+        const dongs = Array.from(new Set(state.trades.map((t) => t.umd_nm))).sort((a, b) =>
+          a.localeCompare(b, "ko")
+        );
+        const optionsHtml = `<option value="">전체 법정동</option>` +
+          dongs.map((d) => `<option value="${escapeHtml(d)}">${escapeHtml(d)}</option>`).join("");
+
+        document.getElementById("all-dong").innerHTML = optionsHtml;
+        document.getElementById("trend-dong").innerHTML = optionsHtml;
+
+        if (dongs.includes(prevAll)) document.getElementById("all-dong").value = prevAll;
+        if (dongs.includes(prevTrend)) document.getElementById("trend-dong").value = prevTrend;
+      }
+
+      function switchTab(tabName) {
+        state.activeTab = tabName;
+        document.querySelectorAll(".tab-btn, .bottom-tab-btn").forEach((btn) => {
+          const isActive = btn.dataset.tab === tabName;
+          btn.classList.toggle("active", isActive);
+          if (btn.getAttribute("role") === "tab") {
+            btn.setAttribute("aria-selected", String(isActive));
+          }
+        });
+        document.querySelectorAll(".tab-panel").forEach((panel) => {
+          panel.classList.toggle("active", panel.id === `panel-${tabName}`);
+        });
+        if (tabName === "trend" && state.chart) {
+          state.chart.resize();
+        }
+      }
+
+      async function fetchAndRender(isManualRefresh) {
+        const refreshBtn = document.getElementById("refresh-btn");
+        const errorBox = document.getElementById("error-box");
+        refreshBtn.classList.add("loading");
+        refreshBtn.disabled = true;
+
+        try {
+          const cacheBustUrl = `${DATA_BASE_URL}?t=${encodeURIComponent(BUILD_VERSION + "_" + Date.now())}`;
+          const resp = await fetch(cacheBustUrl, { cache: "no-store" });
+          if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+          const payload = await resp.json();
+
+          errorBox.classList.remove("visible");
+          state.data = payload;
+          state.trades = Array.isArray(payload.trades) ? payload.trades : [];
+          state.tradesById = new Map(state.trades.map((t) => [t.trade_id, t]));
+
+          updateFavoriteCounters();
+          renderSummary();
+          populateDongSelects();
+          renderChangesTab();
+          renderAllTab();
+          populateTrendComplexOptions(state.selectedComplexKey);
+
+          if (isManualRefresh) {
+            showToast(navigator.onLine ? "최신 실거래 데이터를 불러왔습니다." : "오프라인 상태: 마지막 저장 캐시를 표시 중입니다.");
+          }
+        } catch (err) {
+          errorBox.classList.add("visible");
+          errorBox.innerHTML = `
+            <strong>대시보드 데이터(<code>${DATA_BASE_URL}</code>)를 불러오지 못했습니다.</strong><br/>
+            로컬에서 <code>file://</code>로 직접 열면 CORS 정책으로 차단됩니다. 아래 명령으로 로컬 서버를 실행해 확인하세요:<br/>
+            <code>python3 -m http.server 8000 --directory docs</code> → <code>http://localhost:8000</code>
+          `;
+        } finally {
+          refreshBtn.classList.remove("loading");
+          refreshBtn.disabled = false;
+        }
+      }
+
+      function bindEvents() {
+        document.querySelectorAll(".tab-btn, .bottom-tab-btn").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            switchTab(btn.dataset.tab);
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          });
+        });
+
+        document.getElementById("refresh-btn").addEventListener("click", () => {
+          fetchAndRender(true);
+        });
+
+        // 7일 피드 / 오늘만 세그먼트 토글
+        document.querySelectorAll("[data-feed-scope]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            state.feedScope = btn.dataset.feedScope;
+            document.querySelectorAll("[data-feed-scope]").forEach((b) => {
+              b.classList.toggle("active", b.dataset.feedScope === state.feedScope);
+            });
+            renderChangesTab();
+          });
+        });
+
+        // Tab 1 toggles
+        ["changes-exclude-direct", "changes-exclude-canceled", "changes-favorites-only"].forEach((id) => {
+          document.getElementById(id).addEventListener("change", renderChangesTab);
+        });
+
+        // Tab 2 filters
+        [
+          "all-dong",
+          "all-area",
+          "all-sort",
+          "all-quick",
+          "all-favorites-only",
+          "all-exclude-direct",
+          "all-exclude-canceled",
+        ].forEach((id) => {
+          document.getElementById(id).addEventListener("change", renderAllTab);
+        });
+        ["all-search", "all-min-price", "all-max-price"].forEach((id) => {
+          document.getElementById(id).addEventListener("input", renderAllTab);
+        });
+
+        document.getElementById("all-reset-btn").addEventListener("click", () => {
+          document.getElementById("all-dong").value = "";
+          document.getElementById("all-search").value = "";
+          document.getElementById("all-area").value = "";
+          document.getElementById("all-min-price").value = "";
+          document.getElementById("all-max-price").value = "";
+          document.getElementById("all-sort").value = "first_seen_desc";
+          document.getElementById("all-quick").value = "all";
+          document.getElementById("all-favorites-only").checked = false;
+          document.getElementById("all-exclude-direct").checked = false;
+          document.getElementById("all-exclude-canceled").checked = false;
+          renderAllTab();
+        });
+
+        // Tab 3 controls
+        document.getElementById("trend-dong").addEventListener("change", () => {
+          state.selectedAreaGroup = "all";
+          populateTrendComplexOptions();
+        });
+        document.getElementById("trend-complex").addEventListener("change", (e) => {
+          state.selectedComplexKey = e.target.value;
+          state.selectedAreaGroup = "all";
+          populateTrendAreaOptions();
+        });
+        document.getElementById("trend-area").addEventListener("change", (e) => {
+          state.selectedAreaGroup = e.target.value;
+          renderTrendView();
+        });
+
+        // Delegated clicks: Favorite star & Complex jump
+        document.addEventListener("click", (e) => {
+          const starBtn = e.target.closest("[data-fav-key]");
+          if (starBtn) {
+            const key = starBtn.dataset.favKey;
+            const added = !state.favorites.has(key);
+            if (added) {
+              state.favorites.add(key);
+            } else {
+              state.favorites.delete(key);
+            }
+            saveFavorites();
+            updateFavoriteCounters();
+            renderChangesTab();
+            renderAllTab();
+            populateTrendComplexOptions(state.selectedComplexKey);
+            showToast(added ? "관심 단지에 추가했습니다." : "관심 단지에서 해제했습니다.");
+            return;
+          }
+
+          const jumpBtn = e.target.closest("[data-jump-complex]");
+          if (jumpBtn) {
+            const key = jumpBtn.dataset.jumpComplex;
+            const area = Number(jumpBtn.dataset.jumpArea);
+            document.getElementById("trend-dong").value = "";
+            populateTrendComplexOptions(key);
+            populateTrendAreaOptions(Number.isNaN(area) ? null : area);
+            switchTab("trend");
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          }
+        });
+      }
+
+      registerServiceWorker();
+      bindEvents();
+      fetchAndRender(false);
+    })();
+  </script>
+</body>
+</html>
