@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import os
 import re
 import sys
@@ -45,12 +46,15 @@ def _save_text_atomic(path: Path, content: str) -> None:
         raise
 
 
-def _derive_build_version(last_updated_at: str, fallback_now: datetime) -> str:
-    """스냅샷 업데이트 시각으로부터 캐시 버스팅용 빌드 버전 문자열을 만든다."""
+def _derive_build_version(
+    last_updated_at: str,
+    fallback_now: datetime,
+    template_hash: str = "",
+) -> str:
+    """스냅샷 업데이트 시각과 템플릿 해시로부터 캐시 버스팅용 빌드 버전 문자열을 만든다."""
     digits = re.sub(r"\D", "", last_updated_at)[:14]
-    if len(digits) >= 8:
-        return digits
-    return fallback_now.strftime("%Y%m%d%H%M%S")
+    base = digits if len(digits) >= 8 else fallback_now.strftime("%Y%m%d%H%M%S")
+    return f"{base}-{template_hash}" if template_hash else base
 
 
 def build_recent_7d_feed(
@@ -155,12 +159,13 @@ def build_dashboard_payload(
     filter_cfg: FilterConfig,
     *,
     is_sample: bool = False,
+    template_hash: str = "",
 ) -> dict[str, Any]:
     """스냅샷과 관심 필터 설정으로 대시보드용 JSON 페이로드를 생성한다."""
     now_kst = datetime.now(KST)
     last_run_date = snapshot.metadata.last_run_date or now_kst.date().isoformat()
     last_updated_at = snapshot.metadata.last_updated_at or now_kst.isoformat(timespec="seconds")
-    build_version = _derive_build_version(last_updated_at, now_kst)
+    build_version = _derive_build_version(last_updated_at, now_kst, template_hash=template_hash)
 
     # 최신 filter_config.json 기준으로 파생지표와 관심 매칭을 재반영
     trades_map: dict[str, TradeRecord] = {
@@ -382,7 +387,15 @@ def build_dashboard(
             )
         snapshot = loaded
 
-    payload = build_dashboard_payload(snapshot, filter_cfg, is_sample=use_sample)
+    raw_template_html = template_path.read_text(encoding="utf-8")
+    template_hash = hashlib.sha256(raw_template_html.encode("utf-8")).hexdigest()[:6]
+
+    payload = build_dashboard_payload(
+        snapshot,
+        filter_cfg,
+        is_sample=use_sample,
+        template_hash=template_hash,
+    )
     build_version = str(payload["summary"]["build_version"])
 
     data_out_path = docs_dir / "data" / "dashboard_data.json"
@@ -393,9 +406,7 @@ def build_dashboard(
 
     save_json_atomic(data_out_path, payload)
 
-    template_html = template_path.read_text(encoding="utf-8").replace(
-        "__BUILD_VERSION__", build_version
-    )
+    template_html = raw_template_html.replace("__BUILD_VERSION__", build_version)
     _save_text_atomic(html_out_path, template_html)
 
     sw_js = sw_template_path.read_text(encoding="utf-8").replace(

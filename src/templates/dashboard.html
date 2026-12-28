@@ -945,6 +945,116 @@
       border-bottom: 1px solid var(--border);
     }
 
+    /* Complex Location Map (Tab 3) */
+    .map-section {
+      border-bottom: 1px solid var(--border);
+      background: var(--surface);
+    }
+
+    .map-header {
+      padding: 12px 16px;
+      background: var(--surface-muted);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .map-title-group {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+    }
+
+    .map-title {
+      font-size: 0.88rem;
+      font-weight: 800;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .map-address {
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      word-break: keep-all;
+    }
+
+    .map-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .map-link-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 36px;
+      padding: 0 11px;
+      border-radius: 8px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .map-link-btn:hover {
+      background: var(--primary-soft);
+      border-color: var(--primary-border);
+      color: var(--primary);
+    }
+
+    .map-link-btn.naver {
+      border-color: #bbf7d0;
+      background: #f0fdf4;
+      color: #15803d;
+    }
+
+    .map-link-btn.kakao {
+      border-color: #fde68a;
+      background: #fefce8;
+      color: #a16207;
+    }
+
+    .map-frame-wrap {
+      position: relative;
+      width: 100%;
+      height: 290px;
+      background: #eef2f6;
+    }
+
+    .map-iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+
+    .map-offline-notice {
+      display: none;
+      height: 100%;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+    }
+
+    .map-offline-notice.visible {
+      display: flex;
+    }
+
     .section-heading {
       padding: 12px 16px;
       font-size: 0.86rem;
@@ -1015,6 +1125,14 @@
       .chart-box {
         height: 270px;
         padding: 10px 6px;
+      }
+      .map-frame-wrap {
+        height: 240px;
+      }
+      .map-link-btn {
+        min-height: 44px;
+        padding: 0 12px;
+        font-size: 0.82rem;
       }
       .table-wrap {
         display: none;
@@ -1268,6 +1386,39 @@
           <canvas id="trend-chart"></canvas>
         </div>
 
+        <div class="map-section" id="trend-map-section">
+          <div class="map-header">
+            <div class="map-title-group">
+              <div class="map-title">
+                <span>단지 위치 지도</span>
+              </div>
+              <div class="map-address" id="trend-map-address">-</div>
+            </div>
+            <div class="map-actions">
+              <div class="segmented" role="group" aria-label="지도 검색 기준">
+                <button type="button" class="seg-btn active" data-map-mode="apt">단지명</button>
+                <button type="button" class="seg-btn" data-map-mode="jibun" id="map-mode-jibun">지번</button>
+              </div>
+              <a class="map-link-btn naver" id="map-link-naver" href="#" target="_blank" rel="noopener noreferrer">네이버지도</a>
+              <a class="map-link-btn kakao" id="map-link-kakao" href="#" target="_blank" rel="noopener noreferrer">카카오맵</a>
+              <a class="map-link-btn" id="map-link-google" href="#" target="_blank" rel="noopener noreferrer">구글지도</a>
+            </div>
+          </div>
+          <div class="map-frame-wrap">
+            <iframe
+              id="trend-map-iframe"
+              class="map-iframe"
+              title="선택 단지 위치 지도"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+            <div class="map-offline-notice" id="trend-map-offline">
+              오프라인 상태에서는 지도를 불러올 수 없습니다. 인터넷 연결 후 확인해 주세요.
+            </div>
+          </div>
+        </div>
+
         <div class="section-heading">선택 단지 거래 상세 내역</div>
         <div class="table-wrap">
           <table>
@@ -1344,6 +1495,8 @@
         chart: null,
         selectedComplexKey: "",
         selectedAreaGroup: "all",
+        mapMode: "apt", // "apt" | "jibun"
+        lastMapQuery: "",
         toastTimer: null,
       };
 
@@ -2008,7 +2161,58 @@
           `${trades.length}건 (중개 ${brokerValid.length} · 직거래 ${directValid.length} · 해제 ${canceledList.length})`;
 
         renderTrendChart(trades, brokerValid, directValid, canceledList, medianVal);
+        renderTrendMap(trades);
         renderTrendTable(trades);
+      }
+
+      function renderTrendMap(trades) {
+        const section = document.getElementById("trend-map-section");
+        const addrEl = document.getElementById("trend-map-address");
+        const iframe = document.getElementById("trend-map-iframe");
+        const offlineEl = document.getElementById("trend-map-offline");
+        const jibunBtn = document.getElementById("map-mode-jibun");
+
+        if (!trades || trades.length === 0) {
+          section.style.display = "none";
+          return;
+        }
+        section.style.display = "block";
+
+        const sample = trades[0];
+        const regionName = (state.data && state.data.summary && state.data.summary.region_name) || "대구광역시 수성구";
+        const umd = sample.umd_nm || "";
+        const apt = sample.apt_nm || "";
+        const jibun = (sample.jibun || "").trim();
+
+        jibunBtn.disabled = !jibun;
+        jibunBtn.style.opacity = jibun ? "1" : "0.45";
+        const effectiveMode = (state.mapMode === "jibun" && jibun) ? "jibun" : "apt";
+
+        const fullAddress = [regionName, umd, jibun].filter(Boolean).join(" ");
+        addrEl.textContent = `${apt} · ${fullAddress}`;
+
+        const query = effectiveMode === "jibun"
+          ? [regionName, umd, jibun].filter(Boolean).join(" ")
+          : [regionName, umd, apt].filter(Boolean).join(" ");
+        const encoded = encodeURIComponent(query);
+
+        document.getElementById("map-link-naver").href = `https://map.naver.com/p/search/${encoded}`;
+        document.getElementById("map-link-kakao").href = `https://map.kakao.com/?q=${encoded}`;
+        document.getElementById("map-link-google").href = `https://www.google.com/maps/search/?api=1&query=${encoded}`;
+
+        if (!navigator.onLine) {
+          iframe.style.display = "none";
+          offlineEl.classList.add("visible");
+          return;
+        }
+
+        offlineEl.classList.remove("visible");
+        iframe.style.display = "block";
+
+        if (state.lastMapQuery !== query) {
+          state.lastMapQuery = query;
+          iframe.src = `https://maps.google.com/maps?q=${encoded}&hl=ko&z=16&output=embed`;
+        }
       }
 
       function renderTrendChart(allTrades, brokerValid, directValid, canceledList, medianVal) {
@@ -2353,6 +2557,18 @@
         document.getElementById("trend-area").addEventListener("change", (e) => {
           state.selectedAreaGroup = e.target.value;
           renderTrendView();
+        });
+
+        // 지도 검색 기준 전환 (단지명 / 지번)
+        document.querySelectorAll("[data-map-mode]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            if (btn.disabled) return;
+            state.mapMode = btn.dataset.mapMode;
+            document.querySelectorAll("[data-map-mode]").forEach((b) => {
+              b.classList.toggle("active", b.dataset.mapMode === state.mapMode);
+            });
+            renderTrendView();
+          });
         });
 
         // Delegated clicks: Favorite star & Complex jump

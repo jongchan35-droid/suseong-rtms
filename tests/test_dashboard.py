@@ -154,6 +154,12 @@ def test_build_dashboard_from_trades_json_and_pwa_assets(tmp_path: Path) -> None
     assert 'id="changes-exclude-canceled" checked' in html
     assert 'id="changes-favorites-only"' in html
     assert 'id="all-favorites-only"' in html
+    assert 'id="trend-map-section"' in html
+    assert 'id="trend-map-iframe"' in html
+    assert 'id="map-link-naver"' in html
+    assert 'id="map-link-kakao"' in html
+    assert 'data-map-mode="jibun"' in html
+    assert "maps.google.com/maps?q=" in html
 
     # sw.js Network-First 및 버전 치환 검증
     sw_text = (docs_dir / "sw.js").read_text(encoding="utf-8")
