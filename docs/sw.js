@@ -1,5 +1,5 @@
 const CACHE_PREFIX = "suseong-rtms-";
-const CACHE_NAME = "suseong-rtms-20261227224828";
+const CACHE_NAME = "suseong-rtms-20261228160709";
 const APP_SHELL_URLS = [
   "./",
   "./index.html",
