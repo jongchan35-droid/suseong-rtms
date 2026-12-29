@@ -4,6 +4,8 @@ on:
   schedule:
     # 매일 오전 08:30 (KST) = UTC 전날 23:30
     - cron: "30 23 * * *"
+    # 공공데이터포털 간헐적 타임아웃 보완용 오후 18:30 (KST) = UTC 09:30 (변경 없으면 커밋 스킵)
+    - cron: "30 9 * * *"
   workflow_dispatch:
     inputs:
       backfill_months:

@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import logging
+import re
 import time
 import xml.etree.ElementTree as ET
 from abc import ABC, abstractmethod
@@ -12,6 +13,12 @@ import requests
 from src.models import RawTrade
 
 logger = logging.getLogger(__name__)
+_SERVICE_KEY_RE = re.compile(r"(serviceKey=)[^&\s\"']+", re.IGNORECASE)
+
+
+def mask_sensitive_text(text: str) -> str:
+    """에러 메시지·URL 로그에 포함된 serviceKey 쿼리 값을 마스킹한다."""
+    return _SERVICE_KEY_RE.sub(r"\1***", text)
 
 
 class CollectorError(RuntimeError):
@@ -54,13 +61,18 @@ class BaseCollector(ABC):
         *,
         session: requests.Session | None = None,
         max_retries: int = 3,
-        backoff_base: float = 1.0,
-        timeout: float = 15.0,
+        backoff_base: float = 5.0,
+        timeout: float = 25.0,
         num_of_rows: int = 1000,
         sleep_fn: Callable[[float], None] = time.sleep,
     ) -> None:
         self.service_key = normalize_service_key(api_key)
         self.session = session or requests.Session()
+        if session is None:
+            self.session.headers.setdefault(
+                "User-Agent",
+                "Mozilla/5.0 (compatible; suseong-rtms/1.0)",
+            )
         self.max_retries = max_retries
         self.backoff_base = backoff_base
         self.timeout = timeout
@@ -153,6 +165,7 @@ class BaseCollector(ABC):
                     )
                     self.sleep_fn(delay)
                 else:
+                    safe_err = mask_sensitive_text(str(exc))
                     logger.error(
                         "API 요청/파싱 최종 실패 (%d회 시도): "
                         "lawd_cd=%s deal_ymd=%s page=%d error=%s",
@@ -160,12 +173,13 @@ class BaseCollector(ABC):
                         lawd_cd,
                         deal_ymd,
                         page_no,
-                        exc,
+                        safe_err,
                     )
 
+        safe_last = mask_sensitive_text(str(last_error))
         raise CollectorError(
             f"{self.source_name} 조회 실패 (lawd_cd={lawd_cd}, deal_ymd={deal_ymd}, page={page_no}): "
-            f"{last_error}"
+            f"{safe_last}"
         ) from last_error
 
     @abstractmethod

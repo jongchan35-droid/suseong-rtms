@@ -219,6 +219,7 @@ def test_github_actions_workflow_configuration() -> None:
     content = wf_path.read_text(encoding="utf-8")
 
     assert 'cron: "30 23 * * *"' in content
+    assert 'cron: "30 9 * * *"' in content
     assert "workflow_dispatch:" in content
     assert "contents: write" in content
     assert "secrets.DATA_GO_KR_API_KEY" in content

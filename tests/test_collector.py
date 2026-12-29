@@ -206,3 +206,26 @@ def test_korean_legacy_tags_and_plugin_registry() -> None:
     plugin = create_collector("apt_rent_test", api_key="dummy_key")
     assert isinstance(plugin, DummyRentCollector)
 
+
+def test_error_message_masks_service_key() -> None:
+    secret_key = "SUPER_SECRET_KEY_12345"
+    session = MagicMock(spec=requests.Session)
+    session.get.side_effect = requests.ConnectTimeout(
+        f"Connection timed out for url: https://apis.data.go.kr/test?serviceKey={secret_key}&LAWD_CD=27260"
+    )
+
+    collector = AptTradeCollector(
+        api_key=secret_key,
+        session=session,
+        max_retries=1,
+        backoff_base=0.0,
+        sleep_fn=lambda _: None,
+    )
+
+    with pytest.raises(CollectorError) as exc_info:
+        collector.fetch_month(lawd_cd="27260", deal_ymd="202612")
+
+    assert secret_key not in str(exc_info.value)
+    assert "serviceKey=***" in str(exc_info.value)
+
+
