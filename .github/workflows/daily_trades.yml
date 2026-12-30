@@ -2,10 +2,10 @@ name: Daily Suseong Trades Update
 
 on:
   schedule:
-    # 매일 오전 08:30 (KST) = UTC 전날 23:30
-    - cron: "30 23 * * *"
-    # 공공데이터포털 간헐적 타임아웃 보완용 오후 18:30 (KST) = UTC 09:30 (변경 없으면 커밋 스킵)
-    - cron: "30 9 * * *"
+    # 매일 오전 08:17 (KST) = UTC 전날 23:17 (정각/30분 피크 지연 회피)
+    - cron: "17 23 * * *"
+    # 오후 보완 실행 18:17 (KST) = UTC 09:17 (변경 없으면 커밋 스킵)
+    - cron: "17 9 * * *"
   workflow_dispatch:
     inputs:
       backfill_months:
@@ -22,11 +22,13 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  collect-and-publish:
+  attempt-1:
+    name: Collect & Publish (Runner 1)
     runs-on: ubuntu-latest
     env:
       TZ: Asia/Seoul
-
+    outputs:
+      succeeded: ${{ steps.collect.outputs.succeeded }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -43,13 +45,138 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Collect Suseong-gu real estate trades
+      - name: Collect Suseong-gu real estate trades (Attempt 1)
+        id: collect
         env:
           DATA_GO_KR_API_KEY: ${{ secrets.DATA_GO_KR_API_KEY }}
           BACKFILL_MONTHS: ${{ github.event.inputs.backfill_months }}
         run: |
-          # API 수집 실패 시 src.main이 data/trades.json을 건드리지 않고 exit code 1로 종료하여
-          # 이후 대시보드 갱신 및 커밋/배포 단계가 실행되지 않도록 보호한다.
+          set +e
+          if [ -n "$BACKFILL_MONTHS" ]; then
+            python -m src.main --backfill-months "$BACKFILL_MONTHS"
+          else
+            python -m src.main
+          fi
+          EXIT_CODE=$?
+          set -e
+          if [ "$EXIT_CODE" -eq 0 ]; then
+            echo "succeeded=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "succeeded=false" >> "$GITHUB_OUTPUT"
+            echo "::warning::Runner 1 수집 실패 (exit=$EXIT_CODE). 다른 IP의 새 러너(Runner 2)로 자동 재시도합니다."
+          fi
+
+      - name: Build static PWA dashboard
+        if: steps.collect.outputs.succeeded == 'true'
+        run: python -m src.build_dashboard
+
+      - name: Commit and push updated data and docs
+        if: steps.collect.outputs.succeeded == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/trades.json data/latest_summary.json docs/
+          if git diff --cached --quiet; then
+            echo "No changes in data/ or docs/. Skipping commit."
+            exit 0
+          fi
+          RUN_DATE="$(date +'%Y-%m-%d')"
+          git commit -m "chore(data): update suseong trades and dashboard (${RUN_DATE} KST)"
+          git push
+
+  attempt-2:
+    name: Collect & Publish (Runner 2 Fallback)
+    needs: attempt-1
+    if: needs.attempt-1.outputs.succeeded != 'true'
+    runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Seoul
+    outputs:
+      succeeded: ${{ steps.collect.outputs.succeeded }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+          cache-dependency-path: "requirements.txt"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Collect Suseong-gu real estate trades (Attempt 2)
+        id: collect
+        env:
+          DATA_GO_KR_API_KEY: ${{ secrets.DATA_GO_KR_API_KEY }}
+          BACKFILL_MONTHS: ${{ github.event.inputs.backfill_months }}
+        run: |
+          set +e
+          if [ -n "$BACKFILL_MONTHS" ]; then
+            python -m src.main --backfill-months "$BACKFILL_MONTHS"
+          else
+            python -m src.main
+          fi
+          EXIT_CODE=$?
+          set -e
+          if [ "$EXIT_CODE" -eq 0 ]; then
+            echo "succeeded=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "succeeded=false" >> "$GITHUB_OUTPUT"
+            echo "::warning::Runner 2 수집 실패 (exit=$EXIT_CODE). 다른 IP의 새 러너(Runner 3)로 최종 재시도합니다."
+          fi
+
+      - name: Build static PWA dashboard
+        if: steps.collect.outputs.succeeded == 'true'
+        run: python -m src.build_dashboard
+
+      - name: Commit and push updated data and docs
+        if: steps.collect.outputs.succeeded == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/trades.json data/latest_summary.json docs/
+          if git diff --cached --quiet; then
+            echo "No changes in data/ or docs/. Skipping commit."
+            exit 0
+          fi
+          RUN_DATE="$(date +'%Y-%m-%d')"
+          git commit -m "chore(data): update suseong trades and dashboard (${RUN_DATE} KST)"
+          git push
+
+  attempt-3:
+    name: Collect & Publish (Runner 3 Final Fallback)
+    needs: [attempt-1, attempt-2]
+    if: needs.attempt-1.outputs.succeeded != 'true' && needs.attempt-2.outputs.succeeded != 'true'
+    runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Seoul
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+          cache-dependency-path: "requirements.txt"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Collect Suseong-gu real estate trades (Final Attempt 3)
+        env:
+          DATA_GO_KR_API_KEY: ${{ secrets.DATA_GO_KR_API_KEY }}
+          BACKFILL_MONTHS: ${{ github.event.inputs.backfill_months }}
+        run: |
+          # 최종 3차 시도까지 실패하면 기존 data/trades.json과 docs/를 보존한 채 exit code 1로 종료
           if [ -n "$BACKFILL_MONTHS" ]; then
             python -m src.main --backfill-months "$BACKFILL_MONTHS"
           else
@@ -57,20 +184,17 @@ jobs:
           fi
 
       - name: Build static PWA dashboard
-        run: |
-          python -m src.build_dashboard
+        run: python -m src.build_dashboard
 
       - name: Commit and push updated data and docs
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
           git add data/trades.json data/latest_summary.json docs/
           if git diff --cached --quiet; then
             echo "No changes in data/ or docs/. Skipping commit."
             exit 0
           fi
-
           RUN_DATE="$(date +'%Y-%m-%d')"
           git commit -m "chore(data): update suseong trades and dashboard (${RUN_DATE} KST)"
           git push
