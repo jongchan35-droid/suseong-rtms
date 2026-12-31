@@ -1,23 +1,23 @@
 {
   "summary": {
-    "build_version": "20261230232510-967507",
+    "build_version": "20261231124210-967507",
     "lawd_cd": "27260",
     "region_name": "대구광역시 수성구",
     "source": "RTMSDataSvcAptTradeDev",
-    "last_updated_at": "2026-12-30T23:25:10+09:00",
-    "last_run_date": "2026-12-30",
+    "last_updated_at": "2026-12-31T12:42:10+09:00",
+    "last_run_date": "2026-12-31",
     "fetched_months": [
       "202611",
       "202612"
     ],
-    "total_count": 1605,
-    "new_count": 11,
-    "new_clean_count": 8,
+    "total_count": 1611,
+    "new_count": 6,
+    "new_clean_count": 6,
     "canceled_count": 0,
     "total_canceled_count": 42,
-    "recent_30d_from": "2026-11-30",
-    "recent_30d_count": 165,
-    "recent_30d_clean_count": 148,
+    "recent_30d_from": "2026-12-01",
+    "recent_30d_count": 161,
+    "recent_30d_clean_count": 146,
     "recent_30d_top_trade": {
       "trade_id": "55eb1a5d1b625e27eeef612c",
       "apt_nm": "만촌역태왕디아너스",
@@ -33,8 +33,47 @@
   },
   "recent_7d_feed": [
     {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "is_today": true,
+      "new_count": 6,
+      "new_clean_count": 6,
+      "canceled_count": 0,
+      "items": [
+        {
+          "trade_id": "d5e35587ce533fe1f7d92272",
+          "event_type": "new",
+          "event_date": "2026-12-31"
+        },
+        {
+          "trade_id": "38d76f66f8673625f17e71ce",
+          "event_type": "new",
+          "event_date": "2026-12-31"
+        },
+        {
+          "trade_id": "962998385db98bddb87ef7f5",
+          "event_type": "new",
+          "event_date": "2026-12-31"
+        },
+        {
+          "trade_id": "f04236e397b6d0b27005d576",
+          "event_type": "new",
+          "event_date": "2026-12-31"
+        },
+        {
+          "trade_id": "698d49c9a867dcf2337a2168",
+          "event_type": "new",
+          "event_date": "2026-12-31"
+        },
+        {
+          "trade_id": "fe24ccbe96c188c50c82c829",
+          "event_type": "new",
+          "event_date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "is_today": false,
       "new_count": 11,
       "new_clean_count": 8,
       "canceled_count": 0,
@@ -8112,6 +8151,192 @@
   },
   "trades": [
     {
+      "trade_id": "d5e35587ce533fe1f7d92272",
+      "property_type": "apt_trade",
+      "lawd_cd": "27260",
+      "deal_ymd": "202612",
+      "deal_date": "2026-12-30",
+      "umd_nm": "범물동",
+      "apt_nm": "청구타운",
+      "jibun": "1281",
+      "build_year": 1992,
+      "exclu_use_ar": 134.49,
+      "floor": 2,
+      "deal_amount": 33500,
+      "dealing_type": "중개거래",
+      "is_direct_deal": false,
+      "is_canceled": false,
+      "cancel_deal_day": null,
+      "registration_date": null,
+      "status": "new",
+      "first_seen_at": "2026-12-31",
+      "last_seen_at": "2026-12-31",
+      "canceled_detected_at": null,
+      "apt_dong": null,
+      "analytics": {
+        "comparable_count": 3,
+        "median_price": 33500.0,
+        "diff_from_median_pct": 0.0,
+        "is_new_high": false
+      },
+      "matched_watchlist": false
+    },
+    {
+      "trade_id": "38d76f66f8673625f17e71ce",
+      "property_type": "apt_trade",
+      "lawd_cd": "27260",
+      "deal_ymd": "202612",
+      "deal_date": "2026-12-29",
+      "umd_nm": "파동",
+      "apt_nm": "수성해모로하이엔",
+      "jibun": "1009",
+      "build_year": 2024,
+      "exclu_use_ar": 59.2388,
+      "floor": 5,
+      "deal_amount": 29400,
+      "dealing_type": "중개거래",
+      "is_direct_deal": false,
+      "is_canceled": false,
+      "cancel_deal_day": null,
+      "registration_date": null,
+      "status": "new",
+      "first_seen_at": "2026-12-31",
+      "last_seen_at": "2026-12-31",
+      "canceled_detected_at": null,
+      "apt_dong": null,
+      "analytics": {
+        "comparable_count": 3,
+        "median_price": 31800.0,
+        "diff_from_median_pct": -7.55,
+        "is_new_high": false
+      },
+      "matched_watchlist": false
+    },
+    {
+      "trade_id": "962998385db98bddb87ef7f5",
+      "property_type": "apt_trade",
+      "lawd_cd": "27260",
+      "deal_ymd": "202612",
+      "deal_date": "2026-12-28",
+      "umd_nm": "시지동",
+      "apt_nm": "고산역화성파크드림",
+      "jibun": "600",
+      "build_year": 2019,
+      "exclu_use_ar": 84.8338,
+      "floor": 4,
+      "deal_amount": 45000,
+      "dealing_type": "중개거래",
+      "is_direct_deal": false,
+      "is_canceled": false,
+      "cancel_deal_day": null,
+      "registration_date": null,
+      "status": "new",
+      "first_seen_at": "2026-12-31",
+      "last_seen_at": "2026-12-31",
+      "canceled_detected_at": null,
+      "apt_dong": null,
+      "analytics": {
+        "comparable_count": 1,
+        "median_price": 45000.0,
+        "diff_from_median_pct": 0.0,
+        "is_new_high": false
+      },
+      "matched_watchlist": true
+    },
+    {
+      "trade_id": "f04236e397b6d0b27005d576",
+      "property_type": "apt_trade",
+      "lawd_cd": "27260",
+      "deal_ymd": "202612",
+      "deal_date": "2026-12-22",
+      "umd_nm": "범어동",
+      "apt_nm": "궁전맨션",
+      "jibun": "371",
+      "build_year": 1988,
+      "exclu_use_ar": 84.96,
+      "floor": 1,
+      "deal_amount": 80000,
+      "dealing_type": "중개거래",
+      "is_direct_deal": false,
+      "is_canceled": false,
+      "cancel_deal_day": null,
+      "registration_date": null,
+      "status": "new",
+      "first_seen_at": "2026-12-31",
+      "last_seen_at": "2026-12-31",
+      "canceled_detected_at": null,
+      "apt_dong": null,
+      "analytics": {
+        "comparable_count": 6,
+        "median_price": 107500.0,
+        "diff_from_median_pct": -25.58,
+        "is_new_high": false
+      },
+      "matched_watchlist": true
+    },
+    {
+      "trade_id": "698d49c9a867dcf2337a2168",
+      "property_type": "apt_trade",
+      "lawd_cd": "27260",
+      "deal_ymd": "202612",
+      "deal_date": "2026-12-19",
+      "umd_nm": "범어동",
+      "apt_nm": "수성범어W",
+      "jibun": "2291",
+      "build_year": 2023,
+      "exclu_use_ar": 84.9911,
+      "floor": 45,
+      "deal_amount": 176000,
+      "dealing_type": "중개거래",
+      "is_direct_deal": false,
+      "is_canceled": false,
+      "cancel_deal_day": null,
+      "registration_date": null,
+      "status": "new",
+      "first_seen_at": "2026-12-31",
+      "last_seen_at": "2026-12-31",
+      "canceled_detected_at": null,
+      "apt_dong": null,
+      "analytics": {
+        "comparable_count": 19,
+        "median_price": 176000.0,
+        "diff_from_median_pct": 0.0,
+        "is_new_high": false
+      },
+      "matched_watchlist": true
+    },
+    {
+      "trade_id": "fe24ccbe96c188c50c82c829",
+      "property_type": "apt_trade",
+      "lawd_cd": "27260",
+      "deal_ymd": "202612",
+      "deal_date": "2026-12-04",
+      "umd_nm": "범물동",
+      "apt_nm": "범물보성2차",
+      "jibun": "1269",
+      "build_year": 1992,
+      "exclu_use_ar": 84.99,
+      "floor": 12,
+      "deal_amount": 29500,
+      "dealing_type": "중개거래",
+      "is_direct_deal": false,
+      "is_canceled": false,
+      "cancel_deal_day": null,
+      "registration_date": null,
+      "status": "new",
+      "first_seen_at": "2026-12-31",
+      "last_seen_at": "2026-12-31",
+      "canceled_detected_at": null,
+      "apt_dong": null,
+      "analytics": {
+        "comparable_count": 6,
+        "median_price": 27900.0,
+        "diff_from_median_pct": 5.73,
+        "is_new_high": false
+      },
+      "matched_watchlist": false
+    },
+    {
       "trade_id": "aaba607759e3ad330d84ab35",
       "property_type": "apt_trade",
       "lawd_cd": "27260",
@@ -8129,9 +8354,9 @@
       "is_canceled": false,
       "cancel_deal_day": null,
       "registration_date": null,
-      "status": "new",
+      "status": "unchanged",
       "first_seen_at": "2026-12-30",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -8160,9 +8385,9 @@
       "is_canceled": false,
       "cancel_deal_day": null,
       "registration_date": null,
-      "status": "new",
+      "status": "unchanged",
       "first_seen_at": "2026-12-30",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -8191,9 +8416,9 @@
       "is_canceled": false,
       "cancel_deal_day": null,
       "registration_date": null,
-      "status": "new",
+      "status": "unchanged",
       "first_seen_at": "2026-12-30",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -8222,9 +8447,9 @@
       "is_canceled": false,
       "cancel_deal_day": null,
       "registration_date": null,
-      "status": "new",
+      "status": "unchanged",
       "first_seen_at": "2026-12-30",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -8253,9 +8478,9 @@
       "is_canceled": false,
       "cancel_deal_day": null,
       "registration_date": null,
-      "status": "new",
+      "status": "unchanged",
       "first_seen_at": "2026-12-30",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -8284,9 +8509,9 @@
       "is_canceled": false,
       "cancel_deal_day": null,
       "registration_date": null,
-      "status": "new",
+      "status": "unchanged",
       "first_seen_at": "2026-12-30",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -8315,9 +8540,9 @@
       "is_canceled": false,
       "cancel_deal_day": null,
       "registration_date": null,
-      "status": "new",
+      "status": "unchanged",
       "first_seen_at": "2026-12-30",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -8346,9 +8571,9 @@
       "is_canceled": false,
       "cancel_deal_day": null,
       "registration_date": null,
-      "status": "new",
+      "status": "unchanged",
       "first_seen_at": "2026-12-30",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -8377,9 +8602,9 @@
       "is_canceled": false,
       "cancel_deal_day": null,
       "registration_date": null,
-      "status": "new",
+      "status": "unchanged",
       "first_seen_at": "2026-12-30",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -8408,9 +8633,9 @@
       "is_canceled": false,
       "cancel_deal_day": null,
       "registration_date": null,
-      "status": "new",
+      "status": "unchanged",
       "first_seen_at": "2026-12-30",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -8439,9 +8664,9 @@
       "is_canceled": false,
       "cancel_deal_day": null,
       "registration_date": null,
-      "status": "new",
+      "status": "unchanged",
       "first_seen_at": "2026-12-30",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -8472,7 +8697,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-29",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -8503,7 +8728,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-29",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -8534,7 +8759,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-29",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -8565,7 +8790,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-29",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -8596,7 +8821,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-29",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -8627,7 +8852,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-29",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -8658,7 +8883,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-29",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -8689,7 +8914,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-29",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -8720,7 +8945,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-29",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -8751,7 +8976,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-29",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -8782,7 +9007,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-29",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -8813,7 +9038,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-29",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -8844,7 +9069,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-29",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -8875,7 +9100,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-29",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -8906,7 +9131,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-29",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -8937,7 +9162,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-29",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -8968,7 +9193,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-29",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -8999,7 +9224,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-29",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -9030,7 +9255,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-29",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -9061,7 +9286,7 @@
       "registration_date": "2026-12-18",
       "status": "unchanged",
       "first_seen_at": "2026-12-29",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "수성우방팔레스",
       "analytics": {
@@ -9092,7 +9317,7 @@
       "registration_date": "2026-12-18",
       "status": "unchanged",
       "first_seen_at": "2026-12-29",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "주건축물제1동",
       "analytics": {
@@ -9123,7 +9348,7 @@
       "registration_date": "2026-12-21",
       "status": "unchanged",
       "first_seen_at": "2026-12-29",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "범어네거리 클래시아",
       "analytics": {
@@ -9151,12 +9376,12 @@
       "is_direct_deal": true,
       "is_canceled": false,
       "cancel_deal_day": null,
-      "registration_date": null,
+      "registration_date": "2026-12-24",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
-      "apt_dong": null,
+      "apt_dong": "102",
       "analytics": {
         "comparable_count": 2,
         "median_price": 24650.0,
@@ -9185,7 +9410,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -9216,7 +9441,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -9247,7 +9472,7 @@
       "registration_date": "2026-12-23",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "101",
       "analytics": {
@@ -9278,7 +9503,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -9309,7 +9534,7 @@
       "registration_date": "2026-12-23",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "402",
       "analytics": {
@@ -9340,7 +9565,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -9371,7 +9596,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -9402,7 +9627,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -9433,7 +9658,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -9464,7 +9689,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -9495,7 +9720,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -9526,7 +9751,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -9557,7 +9782,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -9588,7 +9813,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -9619,7 +9844,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": "2026-12-28",
       "apt_dong": null,
       "analytics": {
@@ -9650,7 +9875,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -9681,7 +9906,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -9712,13 +9937,13 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
-        "comparable_count": 5,
-        "median_price": 26800.0,
-        "diff_from_median_pct": 0.0,
+        "comparable_count": 6,
+        "median_price": 27900.0,
+        "diff_from_median_pct": -3.94,
         "is_new_high": false
       },
       "matched_watchlist": false
@@ -9743,7 +9968,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -9774,7 +9999,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -9805,7 +10030,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -9836,7 +10061,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -9867,7 +10092,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -9898,7 +10123,7 @@
       "registration_date": "2026-12-23",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "110",
       "analytics": {
@@ -9929,7 +10154,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -9960,7 +10185,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -9991,7 +10216,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -10022,7 +10247,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -10053,7 +10278,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -10084,7 +10309,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -10115,7 +10340,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -10146,7 +10371,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -10177,7 +10402,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -10208,7 +10433,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -10239,7 +10464,7 @@
       "registration_date": "2026-12-15",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "106",
       "analytics": {
@@ -10270,7 +10495,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -10301,7 +10526,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -10332,7 +10557,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -10363,7 +10588,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -10394,7 +10619,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -10425,7 +10650,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -10456,7 +10681,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -10487,7 +10712,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -10518,7 +10743,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -10549,7 +10774,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -10580,7 +10805,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -10611,7 +10836,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -10642,7 +10867,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -10673,7 +10898,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -10704,7 +10929,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -10735,7 +10960,7 @@
       "registration_date": "2026-12-11",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "101",
       "analytics": {
@@ -10766,7 +10991,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -10797,7 +11022,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -10828,7 +11053,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -10859,7 +11084,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -10890,7 +11115,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -10921,7 +11146,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -10952,7 +11177,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -10983,7 +11208,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -11014,7 +11239,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -11045,7 +11270,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -11076,7 +11301,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -11107,7 +11332,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -11138,7 +11363,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -11169,7 +11394,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -11200,7 +11425,7 @@
       "registration_date": "2026-12-14",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "101",
       "analytics": {
@@ -11231,7 +11456,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -11262,7 +11487,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -11293,7 +11518,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -11324,7 +11549,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -11355,7 +11580,7 @@
       "registration_date": "2026-12-23",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "105동",
       "analytics": {
@@ -11386,7 +11611,7 @@
       "registration_date": "2026-12-22",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "103동",
       "analytics": {
@@ -11417,7 +11642,7 @@
       "registration_date": "2026-12-15",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "202",
       "analytics": {
@@ -11448,7 +11673,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -11479,7 +11704,7 @@
       "registration_date": "2026-12-17",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "301",
       "analytics": {
@@ -11510,7 +11735,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -11541,7 +11766,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -11572,7 +11797,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -11603,7 +11828,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -11634,7 +11859,7 @@
       "registration_date": "2026-12-08",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "201",
       "analytics": {
@@ -11665,7 +11890,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -11696,7 +11921,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -11727,7 +11952,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -11758,7 +11983,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -11789,7 +12014,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -11820,7 +12045,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -11851,7 +12076,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -11882,7 +12107,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -11913,7 +12138,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -11944,7 +12169,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -11975,7 +12200,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -12006,7 +12231,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -12037,7 +12262,7 @@
       "registration_date": "2026-12-04",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "6",
       "analytics": {
@@ -12068,7 +12293,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -12099,7 +12324,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -12130,13 +12355,13 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
-        "comparable_count": 5,
-        "median_price": 26800.0,
-        "diff_from_median_pct": 8.21,
+        "comparable_count": 6,
+        "median_price": 27900.0,
+        "diff_from_median_pct": 3.94,
         "is_new_high": false
       },
       "matched_watchlist": false
@@ -12161,7 +12386,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -12192,7 +12417,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -12223,7 +12448,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -12254,7 +12479,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -12285,7 +12510,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -12316,7 +12541,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -12347,7 +12572,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -12378,7 +12603,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -12409,7 +12634,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -12440,7 +12665,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -12471,7 +12696,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -12502,7 +12727,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -12533,7 +12758,7 @@
       "registration_date": "2026-12-08",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "103",
       "analytics": {
@@ -12564,7 +12789,7 @@
       "registration_date": "2026-12-15",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "202",
       "analytics": {
@@ -12595,7 +12820,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -12626,7 +12851,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -12657,7 +12882,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -12688,7 +12913,7 @@
       "registration_date": "2026-12-24",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "113",
       "analytics": {
@@ -12719,7 +12944,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -12750,7 +12975,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -12781,7 +13006,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -12812,7 +13037,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -12843,7 +13068,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -12874,7 +13099,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -12905,7 +13130,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -12936,7 +13161,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -12967,7 +13192,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -12998,7 +13223,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -13029,7 +13254,7 @@
       "registration_date": "2026-12-02",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "3",
       "analytics": {
@@ -13060,7 +13285,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -13091,7 +13316,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -13122,7 +13347,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -13153,7 +13378,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -13184,7 +13409,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -13215,7 +13440,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -13246,7 +13471,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -13277,7 +13502,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -13308,7 +13533,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -13339,7 +13564,7 @@
       "registration_date": "2026-11-30",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "111",
       "analytics": {
@@ -13370,7 +13595,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -13401,7 +13626,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -13432,7 +13657,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -13463,7 +13688,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -13494,7 +13719,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -13525,7 +13750,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -13556,7 +13781,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -13587,7 +13812,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -13618,7 +13843,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -13649,7 +13874,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -13680,7 +13905,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -13711,7 +13936,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -13742,7 +13967,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -13773,7 +13998,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -13804,7 +14029,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -13835,7 +14060,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -13866,7 +14091,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -13897,7 +14122,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -13928,7 +14153,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -13959,7 +14184,7 @@
       "registration_date": "2026-11-30",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "102",
       "analytics": {
@@ -13990,7 +14215,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -14021,7 +14246,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -14052,7 +14277,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -14083,7 +14308,7 @@
       "registration_date": "2026-12-21",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "253",
       "analytics": {
@@ -14114,7 +14339,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -14145,7 +14370,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -14176,7 +14401,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -14207,7 +14432,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -14238,7 +14463,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -14269,7 +14494,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -14300,7 +14525,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -14331,7 +14556,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -14362,7 +14587,7 @@
       "registration_date": "2026-11-27",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "220",
       "analytics": {
@@ -14393,7 +14618,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -14424,7 +14649,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -14452,12 +14677,12 @@
       "is_direct_deal": false,
       "is_canceled": false,
       "cancel_deal_day": null,
-      "registration_date": null,
+      "registration_date": "2026-12-24",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
-      "apt_dong": null,
+      "apt_dong": "220",
       "analytics": {
         "comparable_count": 1,
         "median_price": 16500.0,
@@ -14486,7 +14711,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -14517,7 +14742,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -14548,7 +14773,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -14579,7 +14804,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -14610,7 +14835,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -14641,7 +14866,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -14672,7 +14897,7 @@
       "registration_date": "2026-11-25",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "107",
       "analytics": {
@@ -14703,7 +14928,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -14734,7 +14959,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -14765,7 +14990,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -14796,7 +15021,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -14827,7 +15052,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -14858,7 +15083,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -14889,7 +15114,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -14920,7 +15145,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -14951,7 +15176,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -14982,7 +15207,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -15013,7 +15238,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -15044,11 +15269,11 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
-        "comparable_count": 18,
+        "comparable_count": 19,
         "median_price": 176000.0,
         "diff_from_median_pct": 4.26,
         "is_new_high": false
@@ -15075,7 +15300,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -15106,7 +15331,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -15137,7 +15362,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -15168,7 +15393,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -15199,7 +15424,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -15230,7 +15455,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -15261,7 +15486,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -15292,7 +15517,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -15323,7 +15548,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -15354,7 +15579,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -15385,7 +15610,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -15416,7 +15641,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -15447,7 +15672,7 @@
       "registration_date": "2026-12-01",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "104",
       "analytics": {
@@ -15478,7 +15703,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -15509,7 +15734,7 @@
       "registration_date": "2026-11-23",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "222",
       "analytics": {
@@ -15540,7 +15765,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -15571,7 +15796,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -15602,7 +15827,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -15633,7 +15858,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -15664,7 +15889,7 @@
       "registration_date": "2026-12-04",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "102",
       "analytics": {
@@ -15695,7 +15920,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -15726,7 +15951,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -15757,7 +15982,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -15788,7 +16013,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -15819,7 +16044,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -15850,7 +16075,7 @@
       "registration_date": "2026-12-24",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "1205",
       "analytics": {
@@ -15878,12 +16103,12 @@
       "is_direct_deal": false,
       "is_canceled": false,
       "cancel_deal_day": null,
-      "registration_date": null,
+      "registration_date": "2026-12-24",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
-      "apt_dong": null,
+      "apt_dong": "101",
       "analytics": {
         "comparable_count": 9,
         "median_price": 57300.0,
@@ -15912,7 +16137,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -15943,7 +16168,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -15974,7 +16199,7 @@
       "registration_date": "2026-12-14",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "103",
       "analytics": {
@@ -16005,7 +16230,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -16036,7 +16261,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -16067,7 +16292,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -16098,7 +16323,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": "2026-12-28",
       "apt_dong": null,
       "analytics": {
@@ -16129,7 +16354,7 @@
       "registration_date": "2026-12-15",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "1413",
       "analytics": {
@@ -16160,7 +16385,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -16191,7 +16416,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -16222,7 +16447,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -16253,7 +16478,7 @@
       "registration_date": "2026-12-04",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "201",
       "analytics": {
@@ -16284,7 +16509,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -16315,7 +16540,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -16346,7 +16571,7 @@
       "registration_date": "2026-12-17",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "101",
       "analytics": {
@@ -16377,7 +16602,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -16408,7 +16633,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -16439,7 +16664,7 @@
       "registration_date": "2026-11-23",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "102",
       "analytics": {
@@ -16470,7 +16695,7 @@
       "registration_date": "2026-12-01",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "105",
       "analytics": {
@@ -16501,7 +16726,7 @@
       "registration_date": "2026-12-07",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "103",
       "analytics": {
@@ -16532,7 +16757,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -16563,7 +16788,7 @@
       "registration_date": "2026-12-14",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "106",
       "analytics": {
@@ -16594,7 +16819,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -16625,7 +16850,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -16656,7 +16881,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -16687,7 +16912,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -16718,7 +16943,7 @@
       "registration_date": "2026-12-08",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "101",
       "analytics": {
@@ -16749,7 +16974,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -16780,11 +17005,11 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
-        "comparable_count": 18,
+        "comparable_count": 19,
         "median_price": 176000.0,
         "diff_from_median_pct": 1.14,
         "is_new_high": false
@@ -16811,7 +17036,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -16842,7 +17067,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -16873,7 +17098,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -16904,7 +17129,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -16935,7 +17160,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -16966,7 +17191,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -16997,7 +17222,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -17028,7 +17253,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -17059,7 +17284,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -17090,7 +17315,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -17121,7 +17346,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -17152,7 +17377,7 @@
       "registration_date": "2026-12-24",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "103동",
       "analytics": {
@@ -17183,7 +17408,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -17214,7 +17439,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -17245,7 +17470,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -17276,7 +17501,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -17307,7 +17532,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -17338,7 +17563,7 @@
       "registration_date": "2026-12-10",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -17369,7 +17594,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": "2026-12-28",
       "apt_dong": null,
       "analytics": {
@@ -17400,7 +17625,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -17431,7 +17656,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -17462,7 +17687,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -17493,7 +17718,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -17524,7 +17749,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -17555,7 +17780,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -17586,7 +17811,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -17617,7 +17842,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -17648,7 +17873,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -17679,7 +17904,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -17707,12 +17932,12 @@
       "is_direct_deal": false,
       "is_canceled": false,
       "cancel_deal_day": null,
-      "registration_date": null,
+      "registration_date": "2026-12-24",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
-      "apt_dong": null,
+      "apt_dong": "5",
       "analytics": {
         "comparable_count": 6,
         "median_price": 14000.0,
@@ -17741,11 +17966,11 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
-        "comparable_count": 18,
+        "comparable_count": 19,
         "median_price": 176000.0,
         "diff_from_median_pct": -1.42,
         "is_new_high": false
@@ -17772,7 +17997,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -17803,7 +18028,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -17834,7 +18059,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -17865,7 +18090,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -17896,7 +18121,7 @@
       "registration_date": "2026-11-20",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "106",
       "analytics": {
@@ -17927,7 +18152,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -17958,7 +18183,7 @@
       "registration_date": "2026-11-17",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "1409",
       "analytics": {
@@ -17989,7 +18214,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -18020,7 +18245,7 @@
       "registration_date": "2026-11-23",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "105",
       "analytics": {
@@ -18051,7 +18276,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -18082,7 +18307,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -18113,7 +18338,7 @@
       "registration_date": "2026-11-18",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "301",
       "analytics": {
@@ -18144,7 +18369,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -18175,7 +18400,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -18206,7 +18431,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -18237,7 +18462,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -18268,7 +18493,7 @@
       "registration_date": "2026-11-27",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "102",
       "analytics": {
@@ -18296,12 +18521,12 @@
       "is_direct_deal": false,
       "is_canceled": false,
       "cancel_deal_day": null,
-      "registration_date": null,
+      "registration_date": "2026-12-24",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
-      "apt_dong": null,
+      "apt_dong": "101",
       "analytics": {
         "comparable_count": 1,
         "median_price": 39000.0,
@@ -18330,7 +18555,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -18361,7 +18586,7 @@
       "registration_date": "2026-11-23",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "201",
       "analytics": {
@@ -18392,7 +18617,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -18423,7 +18648,7 @@
       "registration_date": "2026-12-23",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "103",
       "analytics": {
@@ -18454,7 +18679,7 @@
       "registration_date": "2026-12-22",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "104",
       "analytics": {
@@ -18485,7 +18710,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -18516,7 +18741,7 @@
       "registration_date": "2026-12-23",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "107",
       "analytics": {
@@ -18547,7 +18772,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -18578,7 +18803,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -18609,7 +18834,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -18640,7 +18865,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -18671,7 +18896,7 @@
       "registration_date": "2026-12-23",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "102",
       "analytics": {
@@ -18702,7 +18927,7 @@
       "registration_date": "2026-11-18",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "106",
       "analytics": {
@@ -18733,7 +18958,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -18764,7 +18989,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -18795,7 +19020,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -18826,7 +19051,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -18857,7 +19082,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -18888,7 +19113,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -18916,12 +19141,12 @@
       "is_direct_deal": false,
       "is_canceled": false,
       "cancel_deal_day": null,
-      "registration_date": null,
+      "registration_date": "2026-12-24",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
-      "apt_dong": null,
+      "apt_dong": "1203",
       "analytics": {
         "comparable_count": 3,
         "median_price": 64300.0,
@@ -18950,7 +19175,7 @@
       "registration_date": "2026-12-23",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "101",
       "analytics": {
@@ -18981,7 +19206,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -19012,7 +19237,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -19043,7 +19268,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -19074,7 +19299,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -19105,7 +19330,7 @@
       "registration_date": "2026-11-30",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "102",
       "analytics": {
@@ -19136,7 +19361,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -19167,7 +19392,7 @@
       "registration_date": "2026-12-03",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "201",
       "analytics": {
@@ -19198,7 +19423,7 @@
       "registration_date": "2026-11-16",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "215",
       "analytics": {
@@ -19229,7 +19454,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -19260,7 +19485,7 @@
       "registration_date": "2026-12-18",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "102",
       "analytics": {
@@ -19291,7 +19516,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -19322,7 +19547,7 @@
       "registration_date": "2026-11-26",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "B",
       "analytics": {
@@ -19353,7 +19578,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -19384,7 +19609,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -19415,7 +19640,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -19446,7 +19671,7 @@
       "registration_date": "2026-11-09",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "101",
       "analytics": {
@@ -19477,7 +19702,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -19508,7 +19733,7 @@
       "registration_date": "2026-12-22",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "102",
       "analytics": {
@@ -19539,7 +19764,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -19570,7 +19795,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -19601,7 +19826,7 @@
       "registration_date": "2026-12-23",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "102",
       "analytics": {
@@ -19632,7 +19857,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -19663,7 +19888,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": "2026-12-28",
       "apt_dong": null,
       "analytics": {
@@ -19691,12 +19916,12 @@
       "is_direct_deal": false,
       "is_canceled": false,
       "cancel_deal_day": null,
-      "registration_date": null,
+      "registration_date": "2026-12-24",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
-      "apt_dong": null,
+      "apt_dong": "115",
       "analytics": {
         "comparable_count": 6,
         "median_price": 37500.0,
@@ -19725,7 +19950,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -19756,7 +19981,7 @@
       "registration_date": "2026-11-20",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "104",
       "analytics": {
@@ -19787,7 +20012,7 @@
       "registration_date": "2026-11-16",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "302",
       "analytics": {
@@ -19818,7 +20043,7 @@
       "registration_date": "2026-12-02",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "203",
       "analytics": {
@@ -19849,7 +20074,7 @@
       "registration_date": "2026-12-18",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "102",
       "analytics": {
@@ -19880,7 +20105,7 @@
       "registration_date": "2026-12-04",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "101",
       "analytics": {
@@ -19911,7 +20136,7 @@
       "registration_date": "2026-12-02",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "205",
       "analytics": {
@@ -19942,7 +20167,7 @@
       "registration_date": "2026-11-19",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "207",
       "analytics": {
@@ -19973,7 +20198,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -20004,7 +20229,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -20035,7 +20260,7 @@
       "registration_date": "2026-12-18",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "109",
       "analytics": {
@@ -20066,7 +20291,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -20097,7 +20322,7 @@
       "registration_date": "2026-11-27",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "201",
       "analytics": {
@@ -20128,7 +20353,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -20159,7 +20384,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -20190,7 +20415,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -20221,7 +20446,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -20252,7 +20477,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": "2026-12-28",
       "apt_dong": null,
       "analytics": {
@@ -20283,7 +20508,7 @@
       "registration_date": "2026-12-11",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "101",
       "analytics": {
@@ -20314,7 +20539,7 @@
       "registration_date": "2026-12-22",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "102",
       "analytics": {
@@ -20345,7 +20570,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -20376,7 +20601,7 @@
       "registration_date": "2026-12-23",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "9",
       "analytics": {
@@ -20407,7 +20632,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -20438,7 +20663,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -20469,7 +20694,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -20500,7 +20725,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -20531,7 +20756,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -20562,7 +20787,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -20590,12 +20815,12 @@
       "is_direct_deal": false,
       "is_canceled": false,
       "cancel_deal_day": null,
-      "registration_date": null,
+      "registration_date": "2026-12-24",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
-      "apt_dong": null,
+      "apt_dong": "1102",
       "analytics": {
         "comparable_count": 19,
         "median_price": 56000.0,
@@ -20624,7 +20849,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -20655,7 +20880,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -20686,7 +20911,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -20717,7 +20942,7 @@
       "registration_date": "2026-12-02",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "101",
       "analytics": {
@@ -20748,11 +20973,11 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
-        "comparable_count": 18,
+        "comparable_count": 19,
         "median_price": 176000.0,
         "diff_from_median_pct": -4.26,
         "is_new_high": false
@@ -20779,7 +21004,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -20810,7 +21035,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -20841,7 +21066,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -20872,7 +21097,7 @@
       "registration_date": "2026-12-15",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "102",
       "analytics": {
@@ -20903,7 +21128,7 @@
       "registration_date": "2026-11-12",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "102",
       "analytics": {
@@ -20934,7 +21159,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -20965,7 +21190,7 @@
       "registration_date": "2026-11-18",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "101",
       "analytics": {
@@ -20996,7 +21221,7 @@
       "registration_date": "2026-12-08",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "103",
       "analytics": {
@@ -21027,7 +21252,7 @@
       "registration_date": "2026-11-20",
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": "105",
       "analytics": {
@@ -21058,7 +21283,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -21089,7 +21314,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -21120,7 +21345,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -21151,7 +21376,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -21182,7 +21407,7 @@
       "registration_date": null,
       "status": "unchanged",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-30",
+      "last_seen_at": "2026-12-31",
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
@@ -21930,7 +22155,7 @@
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
-        "comparable_count": 18,
+        "comparable_count": 19,
         "median_price": 176000.0,
         "diff_from_median_pct": 3.41,
         "is_new_high": false
@@ -23666,9 +23891,9 @@
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
-        "comparable_count": 5,
-        "median_price": 108000.0,
-        "diff_from_median_pct": 0.93,
+        "comparable_count": 6,
+        "median_price": 107500.0,
+        "diff_from_median_pct": 1.4,
         "is_new_high": true
       },
       "matched_watchlist": true
@@ -25960,9 +26185,9 @@
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
-        "comparable_count": 2,
-        "median_price": 33750.0,
-        "diff_from_median_pct": 11.11,
+        "comparable_count": 3,
+        "median_price": 33500.0,
+        "diff_from_median_pct": 11.94,
         "is_new_high": true
       },
       "matched_watchlist": false
@@ -29153,9 +29378,9 @@
       "canceled_detected_at": null,
       "apt_dong": "206",
       "analytics": {
-        "comparable_count": 5,
-        "median_price": 26800.0,
-        "diff_from_median_pct": 13.81,
+        "comparable_count": 6,
+        "median_price": 27900.0,
+        "diff_from_median_pct": 9.32,
         "is_new_high": true
       },
       "matched_watchlist": false
@@ -30021,7 +30246,7 @@
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
-        "comparable_count": 18,
+        "comparable_count": 19,
         "median_price": 176000.0,
         "diff_from_median_pct": -3.98,
         "is_new_high": false
@@ -30362,7 +30587,7 @@
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
-        "comparable_count": 18,
+        "comparable_count": 19,
         "median_price": 176000.0,
         "diff_from_median_pct": 0.57,
         "is_new_high": false
@@ -31447,9 +31672,9 @@
       "canceled_detected_at": null,
       "apt_dong": "103",
       "analytics": {
-        "comparable_count": 2,
-        "median_price": 33750.0,
-        "diff_from_median_pct": -11.11,
+        "comparable_count": 3,
+        "median_price": 33500.0,
+        "diff_from_median_pct": -10.45,
         "is_new_high": false
       },
       "matched_watchlist": false
@@ -32315,7 +32540,7 @@
       "canceled_detected_at": null,
       "apt_dong": "102동",
       "analytics": {
-        "comparable_count": 18,
+        "comparable_count": 19,
         "median_price": 176000.0,
         "diff_from_median_pct": -5.68,
         "is_new_high": false
@@ -34113,9 +34338,9 @@
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
-        "comparable_count": 5,
-        "median_price": 26800.0,
-        "diff_from_median_pct": -10.07,
+        "comparable_count": 6,
+        "median_price": 27900.0,
+        "diff_from_median_pct": -13.62,
         "is_new_high": false
       },
       "matched_watchlist": false
@@ -36624,7 +36849,7 @@
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
-        "comparable_count": 18,
+        "comparable_count": 19,
         "median_price": 176000.0,
         "diff_from_median_pct": -0.57,
         "is_new_high": false
@@ -36996,9 +37221,9 @@
       "canceled_detected_at": null,
       "apt_dong": "5",
       "analytics": {
-        "comparable_count": 5,
-        "median_price": 108000.0,
-        "diff_from_median_pct": 0.93,
+        "comparable_count": 6,
+        "median_price": 107500.0,
+        "diff_from_median_pct": 1.4,
         "is_new_high": true
       },
       "matched_watchlist": true
@@ -41336,7 +41561,7 @@
       "canceled_detected_at": null,
       "apt_dong": "104동",
       "analytics": {
-        "comparable_count": 18,
+        "comparable_count": 19,
         "median_price": 176000.0,
         "diff_from_median_pct": 6.82,
         "is_new_high": true
@@ -42235,7 +42460,7 @@
       "canceled_detected_at": null,
       "apt_dong": "101동",
       "analytics": {
-        "comparable_count": 18,
+        "comparable_count": 19,
         "median_price": 176000.0,
         "diff_from_median_pct": -17.61,
         "is_new_high": false
@@ -42855,9 +43080,9 @@
       "canceled_detected_at": null,
       "apt_dong": "203",
       "analytics": {
-        "comparable_count": 5,
-        "median_price": 26800.0,
-        "diff_from_median_pct": -5.97,
+        "comparable_count": 6,
+        "median_price": 27900.0,
+        "diff_from_median_pct": -9.68,
         "is_new_high": false
       },
       "matched_watchlist": false
@@ -43010,7 +43235,7 @@
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
-        "comparable_count": 18,
+        "comparable_count": 19,
         "median_price": 176000.0,
         "diff_from_median_pct": 3.69,
         "is_new_high": false
@@ -43041,7 +43266,7 @@
       "canceled_detected_at": null,
       "apt_dong": "105동",
       "analytics": {
-        "comparable_count": 18,
+        "comparable_count": 19,
         "median_price": 176000.0,
         "diff_from_median_pct": -3.41,
         "is_new_high": false
@@ -44126,7 +44351,7 @@
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
-        "comparable_count": 18,
+        "comparable_count": 19,
         "median_price": 176000.0,
         "diff_from_median_pct": 3.41,
         "is_new_high": false
@@ -44219,9 +44444,9 @@
       "canceled_detected_at": null,
       "apt_dong": "5",
       "analytics": {
-        "comparable_count": 5,
-        "median_price": 108000.0,
-        "diff_from_median_pct": -1.85,
+        "comparable_count": 6,
+        "median_price": 107500.0,
+        "diff_from_median_pct": -1.4,
         "is_new_high": false
       },
       "matched_watchlist": true
@@ -45924,7 +46149,7 @@
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
-        "comparable_count": 18,
+        "comparable_count": 19,
         "median_price": 176000.0,
         "diff_from_median_pct": -10.23,
         "is_new_high": false
@@ -46637,7 +46862,7 @@
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
-        "comparable_count": 18,
+        "comparable_count": 19,
         "median_price": 176000.0,
         "diff_from_median_pct": -9.09,
         "is_new_high": false
@@ -48280,9 +48505,9 @@
       "canceled_detected_at": null,
       "apt_dong": "103",
       "analytics": {
-        "comparable_count": 2,
-        "median_price": 33400.0,
-        "diff_from_median_pct": -4.79,
+        "comparable_count": 3,
+        "median_price": 31800.0,
+        "diff_from_median_pct": 0.0,
         "is_new_high": false
       },
       "matched_watchlist": false
@@ -48807,7 +49032,7 @@
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
-        "comparable_count": 18,
+        "comparable_count": 19,
         "median_price": 176000.0,
         "diff_from_median_pct": -34.09,
         "is_new_high": false
@@ -49582,7 +49807,7 @@
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
-        "comparable_count": 18,
+        "comparable_count": 19,
         "median_price": 176000.0,
         "diff_from_median_pct": -1.7,
         "is_new_high": false
@@ -50605,9 +50830,9 @@
       "canceled_detected_at": null,
       "apt_dong": "108",
       "analytics": {
-        "comparable_count": 2,
-        "median_price": 33400.0,
-        "diff_from_median_pct": 4.79,
+        "comparable_count": 3,
+        "median_price": 31800.0,
+        "diff_from_median_pct": 10.06,
         "is_new_high": true
       },
       "matched_watchlist": false
@@ -52155,9 +52380,9 @@
       "canceled_detected_at": null,
       "apt_dong": "5",
       "analytics": {
-        "comparable_count": 5,
-        "median_price": 108000.0,
-        "diff_from_median_pct": -0.93,
+        "comparable_count": 6,
+        "median_price": 107500.0,
+        "diff_from_median_pct": -0.47,
         "is_new_high": false
       },
       "matched_watchlist": true
@@ -52372,7 +52597,7 @@
       "canceled_detected_at": null,
       "apt_dong": "103동",
       "analytics": {
-        "comparable_count": 18,
+        "comparable_count": 19,
         "median_price": 176000.0,
         "diff_from_median_pct": 2.84,
         "is_new_high": false
@@ -52806,7 +53031,7 @@
       "canceled_detected_at": null,
       "apt_dong": "104동",
       "analytics": {
-        "comparable_count": 18,
+        "comparable_count": 19,
         "median_price": 176000.0,
         "diff_from_median_pct": 0.57,
         "is_new_high": false
@@ -57146,9 +57371,9 @@
       "canceled_detected_at": null,
       "apt_dong": "5",
       "analytics": {
-        "comparable_count": 5,
-        "median_price": 108000.0,
-        "diff_from_median_pct": 0.0,
+        "comparable_count": 6,
+        "median_price": 107500.0,
+        "diff_from_median_pct": 0.47,
         "is_new_high": false
       },
       "matched_watchlist": true
