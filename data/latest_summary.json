@@ -1,143 +1,22 @@
 {
-  "run_date": "2026-12-31",
-  "updated_at": "2026-12-31T12:42:10+09:00",
+  "run_date": "2027-01-01",
+  "updated_at": "2027-01-01T02:10:36+09:00",
   "mode": "daily",
   "lawd_cd": "27260",
   "region_name": "대구광역시 수성구",
   "fetched_months": [
-    "202611",
-    "202612"
+    "202612",
+    "202701"
   ],
   "counts": {
-    "fetched_raw": 431,
+    "fetched_raw": 162,
     "total_accumulated": 1611,
-    "new": 6,
+    "new": 0,
     "canceled": 0,
     "watchlist_total": 663,
-    "watchlist_new": 3,
+    "watchlist_new": 0,
     "watchlist_canceled": 0
   },
-  "new_trades": [
-    {
-      "trade_id": "d5e35587ce533fe1f7d92272",
-      "deal_date": "2026-12-30",
-      "umd_nm": "범물동",
-      "apt_nm": "청구타운",
-      "exclu_use_ar": 134.49,
-      "floor": 2,
-      "deal_amount": 33500,
-      "dealing_type": "중개거래",
-      "is_canceled": false,
-      "cancel_deal_day": null,
-      "status": "new",
-      "matched_watchlist": false,
-      "analytics": {
-        "comparable_count": 3,
-        "median_price": 33500.0,
-        "diff_from_median_pct": 0.0,
-        "is_new_high": false
-      }
-    },
-    {
-      "trade_id": "38d76f66f8673625f17e71ce",
-      "deal_date": "2026-12-29",
-      "umd_nm": "파동",
-      "apt_nm": "수성해모로하이엔",
-      "exclu_use_ar": 59.2388,
-      "floor": 5,
-      "deal_amount": 29400,
-      "dealing_type": "중개거래",
-      "is_canceled": false,
-      "cancel_deal_day": null,
-      "status": "new",
-      "matched_watchlist": false,
-      "analytics": {
-        "comparable_count": 3,
-        "median_price": 31800.0,
-        "diff_from_median_pct": -7.55,
-        "is_new_high": false
-      }
-    },
-    {
-      "trade_id": "962998385db98bddb87ef7f5",
-      "deal_date": "2026-12-28",
-      "umd_nm": "시지동",
-      "apt_nm": "고산역화성파크드림",
-      "exclu_use_ar": 84.8338,
-      "floor": 4,
-      "deal_amount": 45000,
-      "dealing_type": "중개거래",
-      "is_canceled": false,
-      "cancel_deal_day": null,
-      "status": "new",
-      "matched_watchlist": true,
-      "analytics": {
-        "comparable_count": 1,
-        "median_price": 45000.0,
-        "diff_from_median_pct": 0.0,
-        "is_new_high": false
-      }
-    },
-    {
-      "trade_id": "f04236e397b6d0b27005d576",
-      "deal_date": "2026-12-22",
-      "umd_nm": "범어동",
-      "apt_nm": "궁전맨션",
-      "exclu_use_ar": 84.96,
-      "floor": 1,
-      "deal_amount": 80000,
-      "dealing_type": "중개거래",
-      "is_canceled": false,
-      "cancel_deal_day": null,
-      "status": "new",
-      "matched_watchlist": true,
-      "analytics": {
-        "comparable_count": 6,
-        "median_price": 107500.0,
-        "diff_from_median_pct": -25.58,
-        "is_new_high": false
-      }
-    },
-    {
-      "trade_id": "698d49c9a867dcf2337a2168",
-      "deal_date": "2026-12-19",
-      "umd_nm": "범어동",
-      "apt_nm": "수성범어W",
-      "exclu_use_ar": 84.9911,
-      "floor": 45,
-      "deal_amount": 176000,
-      "dealing_type": "중개거래",
-      "is_canceled": false,
-      "cancel_deal_day": null,
-      "status": "new",
-      "matched_watchlist": true,
-      "analytics": {
-        "comparable_count": 19,
-        "median_price": 176000.0,
-        "diff_from_median_pct": 0.0,
-        "is_new_high": false
-      }
-    },
-    {
-      "trade_id": "fe24ccbe96c188c50c82c829",
-      "deal_date": "2026-12-04",
-      "umd_nm": "범물동",
-      "apt_nm": "범물보성2차",
-      "exclu_use_ar": 84.99,
-      "floor": 12,
-      "deal_amount": 29500,
-      "dealing_type": "중개거래",
-      "is_canceled": false,
-      "cancel_deal_day": null,
-      "status": "new",
-      "matched_watchlist": false,
-      "analytics": {
-        "comparable_count": 6,
-        "median_price": 27900.0,
-        "diff_from_median_pct": 5.73,
-        "is_new_high": false
-      }
-    }
-  ],
+  "new_trades": [],
   "canceled_trades": []
 }
