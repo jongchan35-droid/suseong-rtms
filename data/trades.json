@@ -3,13 +3,13 @@
     "lawd_cd": "27260",
     "region_name": "대구광역시 수성구",
     "source": "RTMSDataSvcAptTradeDev",
-    "last_updated_at": "2027-01-01T02:10:36+09:00",
+    "last_updated_at": "2027-01-01T12:49:06+09:00",
     "last_run_date": "2027-01-01",
     "fetched_months": [
       "202612",
       "202701"
     ],
-    "total_count": 1611
+    "total_count": 1622
   },
   "trades": {
     "0041c6a075569e03820398a0": {
@@ -191,9 +191,9 @@
       "canceled_detected_at": null,
       "apt_dong": "105",
       "analytics": {
-        "comparable_count": 17,
-        "median_price": 14000.0,
-        "diff_from_median_pct": -14.29,
+        "comparable_count": 18,
+        "median_price": 14200.0,
+        "diff_from_median_pct": -15.49,
         "is_new_high": false
       },
       "matched_watchlist": false
@@ -501,7 +501,7 @@
       "canceled_detected_at": null,
       "apt_dong": "101동",
       "analytics": {
-        "comparable_count": 26,
+        "comparable_count": 28,
         "median_price": 63000.0,
         "diff_from_median_pct": -4.92,
         "is_new_high": false
@@ -1121,9 +1121,9 @@
       "canceled_detected_at": null,
       "apt_dong": "102",
       "analytics": {
-        "comparable_count": 3,
-        "median_price": 16500.0,
-        "diff_from_median_pct": -4.24,
+        "comparable_count": 4,
+        "median_price": 16150.0,
+        "diff_from_median_pct": -2.17,
         "is_new_high": false
       },
       "matched_watchlist": false
@@ -1238,12 +1238,12 @@
       "is_direct_deal": true,
       "is_canceled": false,
       "cancel_deal_day": null,
-      "registration_date": null,
+      "registration_date": "2026-12-28",
       "status": "unchanged",
       "first_seen_at": "2026-12-29",
       "last_seen_at": "2027-01-01",
       "canceled_detected_at": null,
-      "apt_dong": null,
+      "apt_dong": "105",
       "analytics": {
         "comparable_count": 1,
         "median_price": 28500.0,
@@ -2392,7 +2392,7 @@
       "canceled_detected_at": null,
       "apt_dong": "103동",
       "analytics": {
-        "comparable_count": 26,
+        "comparable_count": 28,
         "median_price": 63000.0,
         "diff_from_median_pct": -1.19,
         "is_new_high": false
@@ -2519,6 +2519,37 @@
         "comparable_count": 2,
         "median_price": 26900.0,
         "diff_from_median_pct": -1.49,
+        "is_new_high": false
+      },
+      "matched_watchlist": false
+    },
+    "0b0461da564dff43ab4d0ca3": {
+      "trade_id": "0b0461da564dff43ab4d0ca3",
+      "property_type": "apt_trade",
+      "lawd_cd": "27260",
+      "deal_ymd": "202612",
+      "deal_date": "2026-12-28",
+      "umd_nm": "중동",
+      "apt_nm": "수성효성해링턴플레이스",
+      "jibun": "641",
+      "build_year": 2020,
+      "exclu_use_ar": 84.9971,
+      "floor": 22,
+      "deal_amount": 64300,
+      "dealing_type": "중개거래",
+      "is_direct_deal": false,
+      "is_canceled": false,
+      "cancel_deal_day": null,
+      "registration_date": null,
+      "status": "new",
+      "first_seen_at": "2027-01-01",
+      "last_seen_at": "2027-01-01",
+      "canceled_detected_at": null,
+      "apt_dong": null,
+      "analytics": {
+        "comparable_count": 28,
+        "median_price": 63000.0,
+        "diff_from_median_pct": 2.06,
         "is_new_high": false
       },
       "matched_watchlist": false
@@ -2819,12 +2850,12 @@
       "is_direct_deal": true,
       "is_canceled": false,
       "cancel_deal_day": null,
-      "registration_date": null,
+      "registration_date": "2026-12-28",
       "status": "unchanged",
       "first_seen_at": "2026-12-29",
       "last_seen_at": "2027-01-01",
       "canceled_detected_at": null,
-      "apt_dong": null,
+      "apt_dong": "117",
       "analytics": {
         "comparable_count": 2,
         "median_price": 17800.0,
@@ -2953,6 +2984,37 @@
         "comparable_count": 15,
         "median_price": 15750.0,
         "diff_from_median_pct": -3.49,
+        "is_new_high": false
+      },
+      "matched_watchlist": false
+    },
+    "0d8f44a17e78f92c8256aebf": {
+      "trade_id": "0d8f44a17e78f92c8256aebf",
+      "property_type": "apt_trade",
+      "lawd_cd": "27260",
+      "deal_ymd": "202612",
+      "deal_date": "2026-12-04",
+      "umd_nm": "수성동4가",
+      "apt_nm": "수성하이츠",
+      "jibun": "1090-8",
+      "build_year": 2000,
+      "exclu_use_ar": 23.533,
+      "floor": 20,
+      "deal_amount": 9000,
+      "dealing_type": "직거래",
+      "is_direct_deal": true,
+      "is_canceled": false,
+      "cancel_deal_day": null,
+      "registration_date": null,
+      "status": "new",
+      "first_seen_at": "2027-01-01",
+      "last_seen_at": "2027-01-01",
+      "canceled_detected_at": null,
+      "apt_dong": null,
+      "analytics": {
+        "comparable_count": 1,
+        "median_price": 8300.0,
+        "diff_from_median_pct": 8.43,
         "is_new_high": false
       },
       "matched_watchlist": false
@@ -3353,7 +3415,7 @@
       "canceled_detected_at": null,
       "apt_dong": "101동",
       "analytics": {
-        "comparable_count": 26,
+        "comparable_count": 28,
         "median_price": 63000.0,
         "diff_from_median_pct": -6.35,
         "is_new_high": false
@@ -4259,6 +4321,37 @@
       },
       "matched_watchlist": false
     },
+    "13a46e46acab2d0ba279023a": {
+      "trade_id": "13a46e46acab2d0ba279023a",
+      "property_type": "apt_trade",
+      "lawd_cd": "27260",
+      "deal_ymd": "202612",
+      "deal_date": "2026-12-30",
+      "umd_nm": "만촌동",
+      "apt_nm": "메트로팔레스1",
+      "jibun": "1356-3",
+      "build_year": 2003,
+      "exclu_use_ar": 134.98,
+      "floor": 4,
+      "deal_amount": 53000,
+      "dealing_type": "중개거래",
+      "is_direct_deal": false,
+      "is_canceled": false,
+      "cancel_deal_day": null,
+      "registration_date": null,
+      "status": "new",
+      "first_seen_at": "2027-01-01",
+      "last_seen_at": "2027-01-01",
+      "canceled_detected_at": null,
+      "apt_dong": null,
+      "analytics": {
+        "comparable_count": 4,
+        "median_price": 53500.0,
+        "diff_from_median_pct": -0.93,
+        "is_new_high": false
+      },
+      "matched_watchlist": true
+    },
     "13da3387c2b9742361cc1de4": {
       "trade_id": "13da3387c2b9742361cc1de4",
       "property_type": "apt_trade",
@@ -4438,9 +4531,9 @@
       "canceled_detected_at": null,
       "apt_dong": "103",
       "analytics": {
-        "comparable_count": 17,
-        "median_price": 14000.0,
-        "diff_from_median_pct": 3.21,
+        "comparable_count": 18,
+        "median_price": 14200.0,
+        "diff_from_median_pct": 1.76,
         "is_new_high": false
       },
       "matched_watchlist": false
@@ -4624,7 +4717,7 @@
       "canceled_detected_at": null,
       "apt_dong": "104동",
       "analytics": {
-        "comparable_count": 26,
+        "comparable_count": 28,
         "median_price": 63000.0,
         "diff_from_median_pct": 3.97,
         "is_new_high": false
@@ -7290,7 +7383,7 @@
       "canceled_detected_at": null,
       "apt_dong": "101동",
       "analytics": {
-        "comparable_count": 26,
+        "comparable_count": 28,
         "median_price": 63000.0,
         "diff_from_median_pct": 0.0,
         "is_new_high": false
@@ -7507,9 +7600,9 @@
       "canceled_detected_at": null,
       "apt_dong": "105",
       "analytics": {
-        "comparable_count": 17,
-        "median_price": 14000.0,
-        "diff_from_median_pct": 23.93,
+        "comparable_count": 18,
+        "median_price": 14200.0,
+        "diff_from_median_pct": 22.18,
         "is_new_high": false
       },
       "matched_watchlist": false
@@ -9367,7 +9460,7 @@
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
-        "comparable_count": 26,
+        "comparable_count": 28,
         "median_price": 63000.0,
         "diff_from_median_pct": 0.0,
         "is_new_high": false
@@ -9652,6 +9745,37 @@
         "is_new_high": false
       },
       "matched_watchlist": true
+    },
+    "304a8d2ba961f51d9638af7b": {
+      "trade_id": "304a8d2ba961f51d9638af7b",
+      "property_type": "apt_trade",
+      "lawd_cd": "27260",
+      "deal_ymd": "202612",
+      "deal_date": "2026-12-30",
+      "umd_nm": "범어동",
+      "apt_nm": "범어역풀비체투인원",
+      "jibun": "790-10",
+      "build_year": 2014,
+      "exclu_use_ar": 30.5895,
+      "floor": 5,
+      "deal_amount": 10750,
+      "dealing_type": "중개거래",
+      "is_direct_deal": false,
+      "is_canceled": false,
+      "cancel_deal_day": null,
+      "registration_date": null,
+      "status": "new",
+      "first_seen_at": "2027-01-01",
+      "last_seen_at": "2027-01-01",
+      "canceled_detected_at": null,
+      "apt_dong": null,
+      "analytics": {
+        "comparable_count": 1,
+        "median_price": 10750.0,
+        "diff_from_median_pct": 0.0,
+        "is_new_high": false
+      },
+      "matched_watchlist": false
     },
     "304f89f41e14382ec0801da5": {
       "trade_id": "304f89f41e14382ec0801da5",
@@ -10607,9 +10731,9 @@
       "canceled_detected_at": null,
       "apt_dong": "103",
       "analytics": {
-        "comparable_count": 17,
-        "median_price": 14000.0,
-        "diff_from_median_pct": 17.14,
+        "comparable_count": 18,
+        "median_price": 14200.0,
+        "diff_from_median_pct": 15.49,
         "is_new_high": false
       },
       "matched_watchlist": false
@@ -10917,9 +11041,9 @@
       "canceled_detected_at": null,
       "apt_dong": "102",
       "analytics": {
-        "comparable_count": 17,
-        "median_price": 14000.0,
-        "diff_from_median_pct": -8.57,
+        "comparable_count": 18,
+        "median_price": 14200.0,
+        "diff_from_median_pct": -9.86,
         "is_new_high": false
       },
       "matched_watchlist": false
@@ -12225,6 +12349,37 @@
         "is_new_high": false
       },
       "matched_watchlist": true
+    },
+    "3f09f5ed06844bb6e8e1dba8": {
+      "trade_id": "3f09f5ed06844bb6e8e1dba8",
+      "property_type": "apt_trade",
+      "lawd_cd": "27260",
+      "deal_ymd": "202612",
+      "deal_date": "2026-12-28",
+      "umd_nm": "중동",
+      "apt_nm": "수성효성해링턴플레이스",
+      "jibun": "641",
+      "build_year": 2020,
+      "exclu_use_ar": 84.6009,
+      "floor": 15,
+      "deal_amount": 60000,
+      "dealing_type": "중개거래",
+      "is_direct_deal": false,
+      "is_canceled": false,
+      "cancel_deal_day": null,
+      "registration_date": null,
+      "status": "new",
+      "first_seen_at": "2027-01-01",
+      "last_seen_at": "2027-01-01",
+      "canceled_detected_at": null,
+      "apt_dong": null,
+      "analytics": {
+        "comparable_count": 28,
+        "median_price": 63000.0,
+        "diff_from_median_pct": -4.76,
+        "is_new_high": false
+      },
+      "matched_watchlist": false
     },
     "3f2ac05871034b3a35d5a687": {
       "trade_id": "3f2ac05871034b3a35d5a687",
@@ -13769,9 +13924,9 @@
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
-        "comparable_count": 17,
-        "median_price": 14000.0,
-        "diff_from_median_pct": -7.86,
+        "comparable_count": 18,
+        "median_price": 14200.0,
+        "diff_from_median_pct": -9.15,
         "is_new_high": false
       },
       "matched_watchlist": false
@@ -14482,9 +14637,9 @@
       "canceled_detected_at": "2026-12-28",
       "apt_dong": null,
       "analytics": {
-        "comparable_count": 17,
-        "median_price": 14000.0,
-        "diff_from_median_pct": 3.21,
+        "comparable_count": 18,
+        "median_price": 14200.0,
+        "diff_from_median_pct": 1.76,
         "is_new_high": false
       },
       "matched_watchlist": false
@@ -14978,9 +15133,9 @@
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
-        "comparable_count": 17,
-        "median_price": 14000.0,
-        "diff_from_median_pct": -7.14,
+        "comparable_count": 18,
+        "median_price": 14200.0,
+        "diff_from_median_pct": -8.45,
         "is_new_high": false
       },
       "matched_watchlist": false
@@ -16159,6 +16314,37 @@
         "comparable_count": 4,
         "median_price": 28750.0,
         "diff_from_median_pct": -9.57,
+        "is_new_high": false
+      },
+      "matched_watchlist": false
+    },
+    "52acf55be15281a36378cae9": {
+      "trade_id": "52acf55be15281a36378cae9",
+      "property_type": "apt_trade",
+      "lawd_cd": "27260",
+      "deal_ymd": "202612",
+      "deal_date": "2026-12-28",
+      "umd_nm": "지산동",
+      "apt_nm": "보성맨션",
+      "jibun": "1270-1",
+      "build_year": 1991,
+      "exclu_use_ar": 113.09,
+      "floor": 8,
+      "deal_amount": 33500,
+      "dealing_type": "중개거래",
+      "is_direct_deal": false,
+      "is_canceled": false,
+      "cancel_deal_day": null,
+      "registration_date": null,
+      "status": "new",
+      "first_seen_at": "2027-01-01",
+      "last_seen_at": "2027-01-01",
+      "canceled_detected_at": null,
+      "apt_dong": null,
+      "analytics": {
+        "comparable_count": 1,
+        "median_price": 33500.0,
+        "diff_from_median_pct": 0.0,
         "is_new_high": false
       },
       "matched_watchlist": false
@@ -17737,9 +17923,9 @@
       "canceled_detected_at": null,
       "apt_dong": "105",
       "analytics": {
-        "comparable_count": 17,
-        "median_price": 14000.0,
-        "diff_from_median_pct": -10.71,
+        "comparable_count": 18,
+        "median_price": 14200.0,
+        "diff_from_median_pct": -11.97,
         "is_new_high": false
       },
       "matched_watchlist": false
@@ -18512,7 +18698,7 @@
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
-        "comparable_count": 26,
+        "comparable_count": 28,
         "median_price": 63000.0,
         "diff_from_median_pct": 0.0,
         "is_new_high": false
@@ -19349,7 +19535,7 @@
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
-        "comparable_count": 26,
+        "comparable_count": 28,
         "median_price": 63000.0,
         "diff_from_median_pct": 1.43,
         "is_new_high": false
@@ -20682,7 +20868,7 @@
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
-        "comparable_count": 26,
+        "comparable_count": 28,
         "median_price": 63000.0,
         "diff_from_median_pct": 1.75,
         "is_new_high": false
@@ -21333,7 +21519,7 @@
       "canceled_detected_at": null,
       "apt_dong": "103동",
       "analytics": {
-        "comparable_count": 26,
+        "comparable_count": 28,
         "median_price": 63000.0,
         "diff_from_median_pct": 2.86,
         "is_new_high": false
@@ -21488,7 +21674,7 @@
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
-        "comparable_count": 26,
+        "comparable_count": 28,
         "median_price": 63000.0,
         "diff_from_median_pct": 1.9,
         "is_new_high": false
@@ -23255,10 +23441,10 @@
       "canceled_detected_at": null,
       "apt_dong": "105동",
       "analytics": {
-        "comparable_count": 1,
-        "median_price": 29000.0,
-        "diff_from_median_pct": 0.0,
-        "is_new_high": false
+        "comparable_count": 2,
+        "median_price": 28500.0,
+        "diff_from_median_pct": 1.75,
+        "is_new_high": true
       },
       "matched_watchlist": false
     },
@@ -23410,9 +23596,40 @@
       "canceled_detected_at": null,
       "apt_dong": "102동",
       "analytics": {
-        "comparable_count": 26,
+        "comparable_count": 28,
         "median_price": 63000.0,
         "diff_from_median_pct": 0.0,
+        "is_new_high": false
+      },
+      "matched_watchlist": false
+    },
+    "770ba00fd7be33c4c0923949": {
+      "trade_id": "770ba00fd7be33c4c0923949",
+      "property_type": "apt_trade",
+      "lawd_cd": "27260",
+      "deal_ymd": "202612",
+      "deal_date": "2026-12-31",
+      "umd_nm": "파동",
+      "apt_nm": "수성아이파크",
+      "jibun": "1000",
+      "build_year": 2016,
+      "exclu_use_ar": 69.97,
+      "floor": 6,
+      "deal_amount": 28000,
+      "dealing_type": "중개거래",
+      "is_direct_deal": false,
+      "is_canceled": false,
+      "cancel_deal_day": null,
+      "registration_date": null,
+      "status": "new",
+      "first_seen_at": "2027-01-01",
+      "last_seen_at": "2027-01-01",
+      "canceled_detected_at": null,
+      "apt_dong": null,
+      "analytics": {
+        "comparable_count": 2,
+        "median_price": 28500.0,
+        "diff_from_median_pct": -1.75,
         "is_new_high": false
       },
       "matched_watchlist": false
@@ -23596,9 +23813,9 @@
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
-        "comparable_count": 3,
-        "median_price": 54000.0,
-        "diff_from_median_pct": -4.07,
+        "comparable_count": 4,
+        "median_price": 53500.0,
+        "diff_from_median_pct": -3.18,
         "is_new_high": false
       },
       "matched_watchlist": true
@@ -23627,9 +23844,9 @@
       "canceled_detected_at": null,
       "apt_dong": "102",
       "analytics": {
-        "comparable_count": 17,
-        "median_price": 14000.0,
-        "diff_from_median_pct": -5.0,
+        "comparable_count": 18,
+        "median_price": 14200.0,
+        "diff_from_median_pct": -6.34,
         "is_new_high": false
       },
       "matched_watchlist": false
@@ -24712,7 +24929,7 @@
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
-        "comparable_count": 26,
+        "comparable_count": 28,
         "median_price": 63000.0,
         "diff_from_median_pct": -5.87,
         "is_new_high": false
@@ -27347,7 +27564,7 @@
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
-        "comparable_count": 26,
+        "comparable_count": 28,
         "median_price": 63000.0,
         "diff_from_median_pct": 2.38,
         "is_new_high": false
@@ -28835,9 +29052,9 @@
       "canceled_detected_at": null,
       "apt_dong": "105",
       "analytics": {
-        "comparable_count": 17,
-        "median_price": 14000.0,
-        "diff_from_median_pct": -4.29,
+        "comparable_count": 18,
+        "median_price": 14200.0,
+        "diff_from_median_pct": -5.63,
         "is_new_high": false
       },
       "matched_watchlist": false
@@ -29145,7 +29362,7 @@
       "canceled_detected_at": null,
       "apt_dong": "101동",
       "analytics": {
-        "comparable_count": 26,
+        "comparable_count": 28,
         "median_price": 63000.0,
         "diff_from_median_pct": 1.11,
         "is_new_high": false
@@ -30478,9 +30695,9 @@
       "canceled_detected_at": null,
       "apt_dong": "105",
       "analytics": {
-        "comparable_count": 17,
-        "median_price": 14000.0,
-        "diff_from_median_pct": 21.43,
+        "comparable_count": 18,
+        "median_price": 14200.0,
+        "diff_from_median_pct": 19.72,
         "is_new_high": false
       },
       "matched_watchlist": false
@@ -31036,9 +31253,9 @@
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
-        "comparable_count": 17,
-        "median_price": 14000.0,
-        "diff_from_median_pct": 0.0,
+        "comparable_count": 18,
+        "median_price": 14200.0,
+        "diff_from_median_pct": -1.41,
         "is_new_high": false
       },
       "matched_watchlist": false
@@ -31284,7 +31501,7 @@
       "canceled_detected_at": null,
       "apt_dong": "101동",
       "analytics": {
-        "comparable_count": 26,
+        "comparable_count": 28,
         "median_price": 63000.0,
         "diff_from_median_pct": 0.0,
         "is_new_high": false
@@ -31377,7 +31594,7 @@
       "canceled_detected_at": null,
       "apt_dong": "102동",
       "analytics": {
-        "comparable_count": 26,
+        "comparable_count": 28,
         "median_price": 63000.0,
         "diff_from_median_pct": -3.17,
         "is_new_high": false
@@ -32369,7 +32586,7 @@
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
-        "comparable_count": 26,
+        "comparable_count": 28,
         "median_price": 63000.0,
         "diff_from_median_pct": -2.06,
         "is_new_high": false
@@ -33492,6 +33709,37 @@
       },
       "matched_watchlist": false
     },
+    "a79cbb5f436a83074a8c4205": {
+      "trade_id": "a79cbb5f436a83074a8c4205",
+      "property_type": "apt_trade",
+      "lawd_cd": "27260",
+      "deal_ymd": "202612",
+      "deal_date": "2026-12-05",
+      "umd_nm": "범어동",
+      "apt_nm": "범어 화산샬레",
+      "jibun": "2238",
+      "build_year": 2014,
+      "exclu_use_ar": 89.8652,
+      "floor": 5,
+      "deal_amount": 93000,
+      "dealing_type": "중개거래",
+      "is_direct_deal": false,
+      "is_canceled": false,
+      "cancel_deal_day": null,
+      "registration_date": null,
+      "status": "new",
+      "first_seen_at": "2027-01-01",
+      "last_seen_at": "2027-01-01",
+      "canceled_detected_at": null,
+      "apt_dong": null,
+      "analytics": {
+        "comparable_count": 1,
+        "median_price": 93000.0,
+        "diff_from_median_pct": 0.0,
+        "is_new_high": false
+      },
+      "matched_watchlist": true
+    },
     "a7ab9ddc4cbbcd839f316d3a": {
       "trade_id": "a7ab9ddc4cbbcd839f316d3a",
       "property_type": "apt_trade",
@@ -33702,9 +33950,9 @@
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
-        "comparable_count": 17,
-        "median_price": 14000.0,
-        "diff_from_median_pct": 17.86,
+        "comparable_count": 18,
+        "median_price": 14200.0,
+        "diff_from_median_pct": 16.2,
         "is_new_high": false
       },
       "matched_watchlist": false
@@ -33857,9 +34105,9 @@
       "canceled_detected_at": null,
       "apt_dong": "107",
       "analytics": {
-        "comparable_count": 3,
-        "median_price": 54000.0,
-        "diff_from_median_pct": 0.0,
+        "comparable_count": 4,
+        "median_price": 53500.0,
+        "diff_from_median_pct": 0.93,
         "is_new_high": false
       },
       "matched_watchlist": true
@@ -34942,9 +35190,9 @@
       "canceled_detected_at": null,
       "apt_dong": "107",
       "analytics": {
-        "comparable_count": 3,
-        "median_price": 54000.0,
-        "diff_from_median_pct": 1.85,
+        "comparable_count": 4,
+        "median_price": 53500.0,
+        "diff_from_median_pct": 2.8,
         "is_new_high": true
       },
       "matched_watchlist": true
@@ -35221,9 +35469,9 @@
       "canceled_detected_at": null,
       "apt_dong": "109",
       "analytics": {
-        "comparable_count": 17,
-        "median_price": 14000.0,
-        "diff_from_median_pct": 14.29,
+        "comparable_count": 18,
+        "median_price": 14200.0,
+        "diff_from_median_pct": 12.68,
         "is_new_high": false
       },
       "matched_watchlist": false
@@ -37081,9 +37329,9 @@
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
-        "comparable_count": 17,
-        "median_price": 14000.0,
-        "diff_from_median_pct": -1.43,
+        "comparable_count": 18,
+        "median_price": 14200.0,
+        "diff_from_median_pct": -2.82,
         "is_new_high": false
       },
       "matched_watchlist": false
@@ -37612,6 +37860,37 @@
         "median_price": 27400.0,
         "diff_from_median_pct": 6.93,
         "is_new_high": true
+      },
+      "matched_watchlist": false
+    },
+    "bb03aa7b442e4609187decbc": {
+      "trade_id": "bb03aa7b442e4609187decbc",
+      "property_type": "apt_trade",
+      "lawd_cd": "27260",
+      "deal_ymd": "202612",
+      "deal_date": "2026-12-15",
+      "umd_nm": "시지동",
+      "apt_nm": "제림은탑맨션",
+      "jibun": "70",
+      "build_year": 1994,
+      "exclu_use_ar": 59.97,
+      "floor": 5,
+      "deal_amount": 15700,
+      "dealing_type": "중개거래",
+      "is_direct_deal": false,
+      "is_canceled": false,
+      "cancel_deal_day": null,
+      "registration_date": null,
+      "status": "new",
+      "first_seen_at": "2027-01-01",
+      "last_seen_at": "2027-01-01",
+      "canceled_detected_at": null,
+      "apt_dong": null,
+      "analytics": {
+        "comparable_count": 4,
+        "median_price": 16150.0,
+        "diff_from_median_pct": -2.79,
+        "is_new_high": false
       },
       "matched_watchlist": false
     },
@@ -39561,7 +39840,7 @@
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
-        "comparable_count": 26,
+        "comparable_count": 28,
         "median_price": 63000.0,
         "diff_from_median_pct": -6.79,
         "is_new_high": false
@@ -41576,9 +41855,9 @@
       "canceled_detected_at": null,
       "apt_dong": "109",
       "analytics": {
-        "comparable_count": 17,
-        "median_price": 14000.0,
-        "diff_from_median_pct": 25.71,
+        "comparable_count": 18,
+        "median_price": 14200.0,
+        "diff_from_median_pct": 23.94,
         "is_new_high": true
       },
       "matched_watchlist": false
@@ -42134,7 +42413,7 @@
       "canceled_detected_at": null,
       "apt_dong": "103동",
       "analytics": {
-        "comparable_count": 26,
+        "comparable_count": 28,
         "median_price": 63000.0,
         "diff_from_median_pct": 4.6,
         "is_new_high": true
@@ -42320,7 +42599,7 @@
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
-        "comparable_count": 26,
+        "comparable_count": 28,
         "median_price": 63000.0,
         "diff_from_median_pct": 2.86,
         "is_new_high": false
@@ -43684,9 +43963,9 @@
       "canceled_detected_at": null,
       "apt_dong": "102",
       "analytics": {
-        "comparable_count": 17,
-        "median_price": 14000.0,
-        "diff_from_median_pct": -38.57,
+        "comparable_count": 18,
+        "median_price": 14200.0,
+        "diff_from_median_pct": -39.44,
         "is_new_high": false
       },
       "matched_watchlist": false
@@ -43932,7 +44211,7 @@
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
-        "comparable_count": 26,
+        "comparable_count": 28,
         "median_price": 63000.0,
         "diff_from_median_pct": -0.79,
         "is_new_high": false
@@ -44490,9 +44769,9 @@
       "canceled_detected_at": null,
       "apt_dong": "102",
       "analytics": {
-        "comparable_count": 3,
-        "median_price": 16500.0,
-        "diff_from_median_pct": 6.06,
+        "comparable_count": 4,
+        "median_price": 16150.0,
+        "diff_from_median_pct": 8.36,
         "is_new_high": true
       },
       "matched_watchlist": false
@@ -44831,9 +45110,9 @@
       "canceled_detected_at": "2026-12-28",
       "apt_dong": null,
       "analytics": {
-        "comparable_count": 17,
-        "median_price": 14000.0,
-        "diff_from_median_pct": 17.14,
+        "comparable_count": 18,
+        "median_price": 14200.0,
+        "diff_from_median_pct": 15.49,
         "is_new_high": false
       },
       "matched_watchlist": false
@@ -45327,7 +45606,7 @@
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
-        "comparable_count": 26,
+        "comparable_count": 28,
         "median_price": 63000.0,
         "diff_from_median_pct": 0.0,
         "is_new_high": false
@@ -45420,7 +45699,7 @@
       "canceled_detected_at": null,
       "apt_dong": "103동",
       "analytics": {
-        "comparable_count": 26,
+        "comparable_count": 28,
         "median_price": 63000.0,
         "diff_from_median_pct": -1.59,
         "is_new_high": false
@@ -46133,7 +46412,7 @@
       "canceled_detected_at": null,
       "apt_dong": "104동",
       "analytics": {
-        "comparable_count": 26,
+        "comparable_count": 28,
         "median_price": 63000.0,
         "diff_from_median_pct": -1.19,
         "is_new_high": false
@@ -47938,6 +48217,37 @@
       },
       "matched_watchlist": true
     },
+    "f5024c77e4e5a2e4385dffc5": {
+      "trade_id": "f5024c77e4e5a2e4385dffc5",
+      "property_type": "apt_trade",
+      "lawd_cd": "27260",
+      "deal_ymd": "202612",
+      "deal_date": "2026-12-11",
+      "umd_nm": "중동",
+      "apt_nm": "코리아파크",
+      "jibun": "400-2",
+      "build_year": 2003,
+      "exclu_use_ar": 77.82,
+      "floor": 5,
+      "deal_amount": 23000,
+      "dealing_type": "중개거래",
+      "is_direct_deal": false,
+      "is_canceled": false,
+      "cancel_deal_day": null,
+      "registration_date": null,
+      "status": "new",
+      "first_seen_at": "2027-01-01",
+      "last_seen_at": "2027-01-01",
+      "canceled_detected_at": null,
+      "apt_dong": null,
+      "analytics": {
+        "comparable_count": 1,
+        "median_price": 23000.0,
+        "diff_from_median_pct": 0.0,
+        "is_new_high": false
+      },
+      "matched_watchlist": false
+    },
     "f51058bfe7556e6c36551bc2": {
       "trade_id": "f51058bfe7556e6c36551bc2",
       "property_type": "apt_trade",
@@ -48403,6 +48713,37 @@
       },
       "matched_watchlist": false
     },
+    "f89c10b2b2c3548cc34ce789": {
+      "trade_id": "f89c10b2b2c3548cc34ce789",
+      "property_type": "apt_trade",
+      "lawd_cd": "27260",
+      "deal_ymd": "202612",
+      "deal_date": "2026-12-14",
+      "umd_nm": "사월동",
+      "apt_nm": "사월보성",
+      "jibun": "464",
+      "build_year": 1996,
+      "exclu_use_ar": 59.97,
+      "floor": 9,
+      "deal_amount": 14400,
+      "dealing_type": "중개거래",
+      "is_direct_deal": false,
+      "is_canceled": false,
+      "cancel_deal_day": null,
+      "registration_date": null,
+      "status": "new",
+      "first_seen_at": "2027-01-01",
+      "last_seen_at": "2027-01-01",
+      "canceled_detected_at": null,
+      "apt_dong": null,
+      "analytics": {
+        "comparable_count": 18,
+        "median_price": 14200.0,
+        "diff_from_median_pct": 1.41,
+        "is_new_high": false
+      },
+      "matched_watchlist": false
+    },
     "f8aabba0d3d2afb26003eb37": {
       "trade_id": "f8aabba0d3d2afb26003eb37",
       "property_type": "apt_trade",
@@ -48861,9 +49202,9 @@
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
-        "comparable_count": 3,
-        "median_price": 16500.0,
-        "diff_from_median_pct": 0.0,
+        "comparable_count": 4,
+        "median_price": 16150.0,
+        "diff_from_median_pct": 2.17,
         "is_new_high": false
       },
       "matched_watchlist": false
@@ -49016,7 +49357,7 @@
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
-        "comparable_count": 26,
+        "comparable_count": 28,
         "median_price": 63000.0,
         "diff_from_median_pct": 3.17,
         "is_new_high": false
@@ -49729,9 +50070,9 @@
       "canceled_detected_at": null,
       "apt_dong": null,
       "analytics": {
-        "comparable_count": 17,
-        "median_price": 14000.0,
-        "diff_from_median_pct": 19.29,
+        "comparable_count": 18,
+        "median_price": 14200.0,
+        "diff_from_median_pct": 17.61,
         "is_new_high": false
       },
       "matched_watchlist": false
